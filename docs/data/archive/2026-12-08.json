@@ -1,70 +1,34 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T11:45:54.988881+00:00",
+  "generated_at": "2026-12-08T18:11:15.889798+00:00",
   "candidates": [
     {
       "rank": 1,
       "repo": "larpcity/larp",
-      "stars": 10553,
-      "star_delta_1d": 1128,
-      "star_delta_7d": 3656,
-      "score": 74.8,
+      "stars": 11463,
+      "star_delta_1d": 910,
+      "star_delta_7d": 4566,
+      "score": 74.4,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +3656⭐",
+      "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +4566⭐",
       "language": "HLSL",
       "topics": []
     },
     {
       "rank": 2,
-      "repo": "deepseek-ai/deepseek-harness",
-      "stars": 292201,
-      "star_delta_1d": 237,
-      "star_delta_7d": 2558,
-      "score": 66.5,
-      "labels": [
-        "🔥爆发中",
-        "🏢大厂背书"
-      ],
-      "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2558⭐",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "cordis",
-        "dsh",
-        "dsh-plugin"
-      ]
-    },
-    {
-      "rank": 3,
-      "repo": "openai/mcpfs",
-      "stars": 3093,
-      "star_delta_1d": 94,
-      "star_delta_7d": 2646,
-      "score": 65.3,
-      "labels": [
-        "🔥爆发中",
-        "🌱新星",
-        "🏢大厂背书"
-      ],
-      "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2646⭐",
-      "language": "Rust",
-      "topics": []
-    },
-    {
-      "rank": 4,
       "repo": "wrong-nebula/sculta",
-      "stars": 13380,
-      "star_delta_1d": 588,
-      "star_delta_7d": 588,
-      "score": 65.2,
+      "stars": 13685,
+      "star_delta_1d": 305,
+      "star_delta_7d": 893,
+      "score": 71.9,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo，本周 +588⭐",
+      "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative ，本周 +893⭐",
       "language": "Rust",
       "topics": [
         "3d",
@@ -78,17 +42,37 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "repo": "deepseek-ai/deepseek-harness",
+      "stars": 292302,
+      "star_delta_1d": 101,
+      "star_delta_7d": 2659,
+      "score": 66.7,
+      "labels": [
+        "🔥爆发中",
+        "🏢大厂背书"
+      ],
+      "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2659⭐",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ]
+    },
+    {
+      "rank": 4,
       "repo": "HKUDS/Game-Anything",
-      "stars": 3184,
-      "star_delta_1d": 719,
-      "star_delta_7d": 2706,
-      "score": 64.1,
+      "stars": 3454,
+      "star_delta_1d": 270,
+      "star_delta_7d": 2976,
+      "score": 64.3,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2706⭐",
+      "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2976⭐",
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -104,134 +88,102 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "repo": "MiniMax-AI/MFlashKV",
-      "stars": 2113,
-      "star_delta_1d": 515,
-      "star_delta_7d": 1533,
-      "score": 63.3,
+      "stars": 2289,
+      "star_delta_1d": 176,
+      "star_delta_7d": 1709,
+      "score": 62.4,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "MiniMax-AI/MFlashKV：，本周 +1533⭐",
+      "one_liner": "MiniMax-AI/MFlashKV：，本周 +1709⭐",
       "language": "C++",
+      "topics": []
+    },
+    {
+      "rank": 6,
+      "repo": "openai/mcpfs",
+      "stars": 3163,
+      "star_delta_1d": 70,
+      "star_delta_7d": 2716,
+      "score": 61.9,
+      "labels": [
+        "🔥爆发中",
+        "🌱新星",
+        "🏢大厂背书"
+      ],
+      "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2716⭐",
+      "language": "Rust",
       "topics": []
     },
     {
       "rank": 7,
-      "repo": "microsoft/markitdown",
-      "stars": 200348,
-      "star_delta_1d": 77,
-      "star_delta_7d": 1072,
-      "score": 62.1,
-      "labels": [
-        "🔥爆发中",
-        "🏢大厂背书"
-      ],
-      "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1072⭐",
-      "language": "Python",
-      "topics": [
-        "autogen",
-        "autogen-extension",
-        "langchain",
-        "markdown",
-        "microsoft-office",
-        "openai",
-        "pdf"
-      ]
-    },
-    {
-      "rank": 8,
-      "repo": "BilibiliSponsorBlock/plugin",
-      "stars": 720,
-      "star_delta_1d": 77,
-      "star_delta_7d": 321,
-      "score": 61.6,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +321⭐",
-      "language": "TypeScript",
-      "topics": []
-    },
-    {
-      "rank": 9,
       "repo": "mxhm11cr/WSM",
-      "stars": 5456,
-      "star_delta_1d": 344,
-      "star_delta_7d": 4783,
-      "score": 61.2,
+      "stars": 5649,
+      "star_delta_1d": 193,
+      "star_delta_7d": 4976,
+      "score": 61.1,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4783⭐",
+      "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4976⭐",
       "language": "C++",
       "topics": []
     },
     {
-      "rank": 10,
+      "rank": 8,
       "repo": "xikhar/pixelcore",
-      "stars": 1736,
-      "star_delta_1d": 243,
-      "star_delta_7d": 1344,
-      "score": 60.6,
+      "stars": 1884,
+      "star_delta_1d": 148,
+      "star_delta_7d": 1492,
+      "score": 60.3,
       "labels": [
         "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1344⭐",
+      "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1492⭐",
       "language": "JavaScript",
       "topics": []
     },
     {
-      "rank": 11,
-      "repo": "anomalyco/opencode",
-      "stars": 231761,
-      "star_delta_1d": 112,
-      "star_delta_7d": 1337,
-      "score": 60.0,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1337⭐",
-      "language": "TypeScript",
-      "topics": []
-    },
-    {
-      "rank": 12,
-      "repo": "yt-dlp/yt-dlp",
-      "stars": 213846,
-      "star_delta_1d": 139,
-      "star_delta_7d": 1738,
-      "score": 59.3,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1738⭐",
-      "language": "Python",
-      "topics": [
-        "cli",
-        "downloader",
-        "python",
-        "sponsorblock",
-        "youtube-dl",
-        "youtube-downloader",
-        "yt-dlp"
-      ]
-    },
-    {
-      "rank": 13,
-      "repo": "firecrawl/firecrawl",
-      "stars": 218198,
-      "star_delta_1d": 193,
-      "star_delta_7d": 3910,
+      "rank": 9,
+      "repo": "DietrichGebert/ponytail",
+      "stars": 207132,
+      "star_delta_1d": 189,
+      "star_delta_7d": 4382,
       "score": 59.2,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +3910⭐",
+      "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4382⭐",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ]
+    },
+    {
+      "rank": 10,
+      "repo": "firecrawl/firecrawl",
+      "stars": 218292,
+      "star_delta_1d": 94,
+      "star_delta_7d": 4004,
+      "score": 58.6,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +4004⭐",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -256,75 +208,67 @@
       ]
     },
     {
+      "rank": 11,
+      "repo": "BilibiliSponsorBlock/plugin",
+      "stars": 770,
+      "star_delta_1d": 50,
+      "star_delta_7d": 371,
+      "score": 58.2,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +371⭐",
+      "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "rank": 12,
+      "repo": "microsoft/markitdown",
+      "stars": 200396,
+      "star_delta_1d": 48,
+      "star_delta_7d": 1120,
+      "score": 58.2,
+      "labels": [
+        "🏢大厂背书"
+      ],
+      "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1120⭐",
+      "language": "Python",
+      "topics": [
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "markdown",
+        "microsoft-office",
+        "openai",
+        "pdf"
+      ]
+    },
+    {
+      "rank": 13,
+      "repo": "sai2fast/zword",
+      "stars": 1090,
+      "star_delta_1d": 286,
+      "star_delta_7d": 701,
+      "score": 58.0,
+      "labels": [
+        "🔥爆发中",
+        "🌱新星"
+      ],
+      "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +701⭐",
+      "language": "Rust",
+      "topics": []
+    },
+    {
       "rank": 14,
-      "repo": "DietrichGebert/ponytail",
-      "stars": 206943,
-      "star_delta_1d": 283,
-      "star_delta_7d": 4193,
-      "score": 59.0,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4193⭐",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
-      ]
-    },
-    {
-      "rank": 15,
-      "repo": "trimstray/the-book-of-secret-knowledge",
-      "stars": 264479,
-      "star_delta_1d": 106,
-      "star_delta_7d": 1661,
-      "score": 57.9,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1661⭐",
-      "language": "unknown",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "bsd",
-        "cheatsheets",
-        "devops",
-        "guidelines",
-        "hacking",
-        "hacks",
-        "howtos",
-        "linux",
-        "lists",
-        "manuals",
-        "one-liners",
-        "pentesters",
-        "resources",
-        "search-engines",
-        "security",
-        "security-researchers",
-        "sysops"
-      ]
-    },
-    {
-      "rank": 16,
       "repo": "morluto/rea",
-      "stars": 493103,
-      "star_delta_1d": 516,
-      "star_delta_7d": 7317,
-      "score": 57.8,
+      "stars": 493478,
+      "star_delta_1d": 375,
+      "star_delta_7d": 7692,
+      "score": 58.0,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7317⭐",
+      "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7692⭐",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -350,16 +294,16 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 15,
       "repo": "affaan-m/ECC",
-      "stars": 318963,
-      "star_delta_1d": 390,
-      "star_delta_7d": 4645,
-      "score": 57.7,
+      "stars": 319314,
+      "star_delta_1d": 351,
+      "star_delta_7d": 4996,
+      "score": 58.0,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4645⭐",
+      "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4996⭐",
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -373,44 +317,16 @@
       ]
     },
     {
-      "rank": 18,
-      "repo": "atomsprout/vphone-windows",
-      "stars": 1164,
-      "star_delta_1d": 207,
-      "star_delta_7d": 694,
-      "score": 57.5,
-      "labels": [
-        "🔥爆发中",
-        "🌱新星"
-      ],
-      "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +694⭐",
-      "language": "PowerShell",
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ]
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "repo": "NousResearch/hermes-agent",
-      "stars": 269151,
-      "star_delta_1d": 116,
-      "star_delta_7d": 1679,
-      "score": 57.2,
+      "stars": 269255,
+      "star_delta_1d": 104,
+      "star_delta_7d": 1783,
+      "score": 57.5,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1679⭐",
+      "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1783⭐",
       "language": "Python",
       "topics": [
         "ai",
@@ -429,16 +345,61 @@
       ]
     },
     {
-      "rank": 20,
-      "repo": "sindresorhus/awesome",
-      "stars": 549338,
-      "star_delta_1d": 211,
-      "star_delta_7d": 3496,
-      "score": 57.0,
+      "rank": 17,
+      "repo": "obra/superpowers",
+      "stars": 334914,
+      "star_delta_1d": 179,
+      "star_delta_7d": 3414,
+      "score": 57.3,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3496⭐",
+      "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3414⭐",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ]
+    },
+    {
+      "rank": 18,
+      "repo": "yt-dlp/yt-dlp",
+      "stars": 213930,
+      "star_delta_1d": 84,
+      "star_delta_7d": 1822,
+      "score": 57.3,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1822⭐",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ]
+    },
+    {
+      "rank": 19,
+      "repo": "sindresorhus/awesome",
+      "stars": 549510,
+      "star_delta_1d": 172,
+      "star_delta_7d": 3668,
+      "score": 57.1,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3668⭐",
       "language": "unknown",
       "topics": [
         "awesome",
@@ -449,16 +410,58 @@
       ]
     },
     {
+      "rank": 20,
+      "repo": "atomsprout/vphone-windows",
+      "stars": 1251,
+      "star_delta_1d": 87,
+      "star_delta_7d": 781,
+      "score": 55.8,
+      "labels": [
+        "🔥爆发中",
+        "🌱新星"
+      ],
+      "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +781⭐",
+      "language": "PowerShell",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ]
+    },
+    {
       "rank": 21,
-      "repo": "public-apis/public-apis",
-      "stars": 503642,
-      "star_delta_1d": 90,
-      "star_delta_7d": 1239,
-      "score": 57.0,
+      "repo": "anomalyco/opencode",
+      "stars": 231826,
+      "star_delta_1d": 65,
+      "star_delta_7d": 1402,
+      "score": 55.3,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1239⭐",
+      "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1402⭐",
+      "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "rank": 22,
+      "repo": "public-apis/public-apis",
+      "stars": 503713,
+      "star_delta_1d": 71,
+      "star_delta_7d": 1310,
+      "score": 54.6,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1310⭐",
       "language": "Python",
       "topics": [
         "api",
@@ -477,119 +480,16 @@
       ]
     },
     {
-      "rank": 22,
-      "repo": "avelino/awesome-go",
-      "stars": 198386,
-      "star_delta_1d": 167,
-      "star_delta_7d": 1353,
-      "score": 57.0,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1353⭐",
-      "language": "Go",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "go",
-        "golang",
-        "golang-library",
-        "hacktoberfest"
-      ]
-    },
-    {
       "rank": 23,
-      "repo": "obra/superpowers",
-      "stars": 334735,
-      "star_delta_1d": 252,
-      "star_delta_7d": 3235,
-      "score": 56.9,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3235⭐",
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ]
-    },
-    {
-      "rank": 24,
-      "repo": "google-deepmind/formal-papers",
-      "stars": 1355,
-      "star_delta_1d": 71,
-      "star_delta_7d": 939,
-      "score": 56.5,
-      "labels": [
-        "🔥爆发中",
-        "🌱新星"
-      ],
-      "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +939⭐",
-      "language": "Lean",
-      "topics": []
-    },
-    {
-      "rank": 25,
-      "repo": "awesome-selfhosted/awesome-selfhosted",
-      "stars": 344277,
-      "star_delta_1d": 111,
-      "star_delta_7d": 2038,
-      "score": 56.0,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2038⭐",
-      "language": "unknown",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "cloud",
-        "free-software",
-        "hosting",
-        "privacy",
-        "self-hosted",
-        "selfhosted"
-      ]
-    },
-    {
-      "rank": 26,
-      "repo": "codecrafters-io/build-your-own-x",
-      "stars": 568066,
-      "star_delta_1d": 99,
-      "star_delta_7d": 1317,
-      "score": 55.7,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1317⭐",
-      "language": "Markdown",
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ]
-    },
-    {
-      "rank": 27,
       "repo": "seeARMS/keystone",
-      "stars": 1350,
-      "star_delta_1d": 22,
-      "star_delta_7d": 848,
-      "score": 55.0,
+      "stars": 1364,
+      "star_delta_1d": 14,
+      "star_delta_7d": 862,
+      "score": 54.5,
       "labels": [
         "🌱新星"
       ],
-      "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +848⭐",
+      "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +862⭐",
       "language": "Python",
       "topics": [
         "ai-key",
@@ -615,32 +515,16 @@
       ]
     },
     {
-      "rank": 28,
-      "repo": "datawhalechina/how-agentic",
-      "stars": 1101,
-      "star_delta_1d": 279,
-      "star_delta_7d": 515,
-      "score": 54.9,
-      "labels": [
-        "🔥爆发中",
-        "🌱新星"
-      ],
-      "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +515⭐",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "rank": 29,
+      "rank": 24,
       "repo": "EL4CTEO/rust-blender-mcp",
-      "stars": 890,
-      "star_delta_1d": 127,
-      "star_delta_7d": 560,
-      "score": 54.8,
+      "stars": 972,
+      "star_delta_1d": 82,
+      "star_delta_7d": 642,
+      "score": 53.1,
       "labels": [
-        "🔥爆发中",
         "🌱新星"
       ],
-      "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +560⭐",
+      "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +642⭐",
       "language": "Rust",
       "topics": [
         "3d",
@@ -661,67 +545,155 @@
       ]
     },
     {
-      "rank": 30,
-      "repo": "sai2fast/zword",
-      "stars": 804,
-      "star_delta_1d": 415,
-      "star_delta_7d": 415,
-      "score": 52.3,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +415⭐",
-      "language": "Rust",
-      "topics": []
-    },
-    {
-      "rank": 31,
-      "repo": "nvdriver/nvdriver-windows",
-      "stars": 834,
-      "star_delta_1d": 94,
-      "star_delta_7d": 488,
-      "score": 51.8,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +488⭐",
-      "language": "Rust",
-      "topics": [
-        "driver",
-        "gpu",
-        "no-std",
-        "nvdriver",
-        "open-source",
-        "rust",
-        "wddm",
-        "windows"
-      ]
-    },
-    {
-      "rank": 32,
-      "repo": "anthropics/skills",
-      "stars": 205721,
-      "star_delta_1d": 170,
-      "star_delta_7d": 2594,
-      "score": 50.7,
+      "rank": 25,
+      "repo": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 344353,
+      "star_delta_1d": 76,
+      "star_delta_7d": 2114,
+      "score": 52.8,
       "labels": [
         "🔥爆发中"
       ],
-      "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2594⭐",
+      "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2114⭐",
+      "language": "unknown",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy",
+        "self-hosted",
+        "selfhosted"
+      ]
+    },
+    {
+      "rank": 26,
+      "repo": "trimstray/the-book-of-secret-knowledge",
+      "stars": 264540,
+      "star_delta_1d": 61,
+      "star_delta_7d": 1722,
+      "score": 52.6,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1722⭐",
+      "language": "unknown",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "cheatsheets",
+        "devops",
+        "guidelines",
+        "hacking",
+        "hacks",
+        "howtos",
+        "linux",
+        "lists",
+        "manuals",
+        "one-liners",
+        "pentesters",
+        "resources",
+        "search-engines",
+        "security",
+        "security-researchers",
+        "sysops"
+      ]
+    },
+    {
+      "rank": 27,
+      "repo": "codecrafters-io/build-your-own-x",
+      "stars": 568131,
+      "star_delta_1d": 65,
+      "star_delta_7d": 1382,
+      "score": 51.2,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1382⭐",
+      "language": "Markdown",
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ]
+    },
+    {
+      "rank": 28,
+      "repo": "anthropics/skills",
+      "stars": 205826,
+      "star_delta_1d": 105,
+      "star_delta_7d": 2699,
+      "score": 50.9,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2699⭐",
       "language": "Python",
       "topics": [
         "agent-skills"
       ]
     },
     {
-      "rank": 33,
-      "repo": "ollama/ollama",
-      "stars": 189577,
-      "star_delta_1d": 51,
-      "star_delta_7d": 841,
-      "score": 50.2,
+      "rank": 29,
+      "repo": "google-deepmind/formal-papers",
+      "stars": 1383,
+      "star_delta_1d": 28,
+      "star_delta_7d": 967,
+      "score": 50.7,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +967⭐",
+      "language": "Lean",
+      "topics": []
+    },
+    {
+      "rank": 30,
+      "repo": "QwinkleTee/fastsh",
+      "stars": 727,
+      "star_delta_1d": 243,
+      "star_delta_7d": 243,
+      "score": 50.1,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in，本周 +243⭐",
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "rank": 31,
+      "repo": "avelino/awesome-go",
+      "stars": 198431,
+      "star_delta_1d": 45,
+      "star_delta_7d": 1398,
+      "score": 49.3,
       "labels": [],
-      "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +841⭐",
+      "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1398⭐",
+      "language": "Go",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "rank": 32,
+      "repo": "ollama/ollama",
+      "stars": 189612,
+      "star_delta_1d": 35,
+      "star_delta_7d": 876,
+      "score": 48.6,
+      "labels": [],
+      "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +876⭐",
       "language": "Go",
       "topics": [
         "deepseek",
@@ -741,204 +713,28 @@
       ]
     },
     {
+      "rank": 33,
+      "repo": "datawhalechina/how-agentic",
+      "stars": 1161,
+      "star_delta_1d": 60,
+      "star_delta_7d": 575,
+      "score": 48.1,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +575⭐",
+      "language": "Python",
+      "topics": []
+    },
+    {
       "rank": 34,
-      "repo": "liebridunin1973/meshmuse",
-      "stars": 688,
-      "star_delta_1d": 255,
-      "star_delta_7d": 255,
-      "score": 49.7,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +255⭐",
-      "language": "unknown",
-      "topics": [
-        "3d-modeling",
-        "ai-3d",
-        "ai-assistant",
-        "automation",
-        "blender",
-        "blender-addon",
-        "blender-extension",
-        "creative-tools",
-        "lighting",
-        "llm",
-        "local-llm",
-        "materials",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "procedural-modeling",
-        "scene-generation",
-        "text-to-3d",
-        "windows"
-      ]
-    },
-    {
-      "rank": 35,
-      "repo": "RX-003/g1-multiline-research",
-      "stars": 1148,
-      "star_delta_1d": 59,
-      "star_delta_7d": 747,
-      "score": 49.6,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +747⭐",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "rank": 36,
-      "repo": "luka0x12/Lyra",
-      "stars": 1851,
-      "star_delta_1d": 31,
-      "star_delta_7d": 1230,
-      "score": 49.4,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1230⭐",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "rank": 37,
-      "repo": "multica-ai/andrej-karpathy-skills",
-      "stars": 239330,
-      "star_delta_1d": 106,
-      "star_delta_7d": 1571,
-      "score": 46.8,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1571⭐",
-      "language": "unknown",
-      "topics": []
-    },
-    {
-      "rank": 38,
-      "repo": "mattpocock/skills",
-      "stars": 342483,
-      "star_delta_1d": 402,
-      "star_delta_7d": 5495,
-      "score": 46.7,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5495⭐",
-      "language": "Shell",
-      "topics": []
-    },
-    {
-      "rank": 39,
-      "repo": "521xueweihan/HelloGitHub",
-      "stars": 193802,
-      "star_delta_1d": 142,
-      "star_delta_7d": 1437,
-      "score": 46.3,
-      "labels": [
-        "🔥爆发中"
-      ],
-      "one_liner": "521xueweihan/HelloGitHub：:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source proj，本周 +1437⭐",
-      "language": "Python",
-      "topics": [
-        "awesome",
-        "github",
-        "hellogithub",
-        "python"
-      ]
-    },
-    {
-      "rank": 40,
-      "repo": "paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1395,
-      "star_delta_1d": 40,
-      "star_delta_7d": 599,
-      "score": 46.0,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +599⭐",
-      "language": "HTML",
-      "topics": []
-    },
-    {
-      "rank": 41,
-      "repo": "aporiafox/AI-Xue",
-      "stars": 611,
-      "star_delta_1d": 193,
-      "star_delta_7d": 193,
-      "score": 45.7,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +193⭐",
-      "language": "Typst",
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm",
-        "textbook",
-        "typst"
-      ]
-    },
-    {
-      "rank": 42,
-      "repo": "huladabang/luci-theme-maofan",
-      "stars": 704,
-      "star_delta_1d": 54,
-      "star_delta_7d": 302,
-      "score": 45.5,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "huladabang/luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘，本周 +302⭐",
-      "language": "JavaScript",
-      "topics": []
-    },
-    {
-      "rank": 43,
-      "repo": "MiniMax-AI/MiniMax-M4",
-      "stars": 1214,
-      "star_delta_1d": 28,
-      "star_delta_7d": 808,
-      "score": 45.3,
-      "labels": [
-        "🌱新星"
-      ],
-      "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +808⭐",
-      "language": "unknown",
-      "topics": []
-    },
-    {
-      "rank": 44,
-      "repo": "ossu/computer-science",
-      "stars": 212383,
-      "star_delta_1d": 27,
-      "star_delta_7d": 651,
-      "score": 44.9,
-      "labels": [],
-      "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +651⭐",
-      "language": "HTML",
-      "topics": [
-        "awesome-list",
-        "computer-science",
-        "courses",
-        "curriculum"
-      ]
-    },
-    {
-      "rank": 45,
       "repo": "n8n-io/n8n",
-      "stars": 213462,
-      "star_delta_1d": 41,
-      "star_delta_7d": 720,
-      "score": 44.8,
+      "stars": 213515,
+      "star_delta_1d": 53,
+      "star_delta_7d": 773,
+      "score": 47.6,
       "labels": [],
-      "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +720⭐",
+      "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +773⭐",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -964,97 +760,213 @@
       ]
     },
     {
-      "rank": 46,
-      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-      "stars": 613,
-      "star_delta_1d": 51,
-      "star_delta_7d": 244,
-      "score": 43.1,
+      "rank": 35,
+      "repo": "luka0x12/Lyra",
+      "stars": 1868,
+      "star_delta_1d": 17,
+      "star_delta_7d": 1247,
+      "score": 47.4,
       "labels": [
         "🌱新星"
       ],
-      "one_liner": "l0K1ngg/how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释，本周 +244⭐",
-      "language": "Jupyter Notebook",
-      "topics": [
-        "chinese",
-        "deep-learning",
-        "from-scratch",
-        "gpt",
-        "llm",
-        "lora",
-        "pytorch",
-        "transformer",
-        "tutorial"
-      ]
+      "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1247⭐",
+      "language": "Python",
+      "topics": []
     },
     {
-      "rank": 47,
-      "repo": "VRonGitHub/RustCord",
-      "stars": 709,
-      "star_delta_1d": 15,
-      "star_delta_7d": 279,
-      "score": 42.8,
+      "rank": 36,
+      "repo": "bruceblay/materia-ui",
+      "stars": 528,
+      "star_delta_1d": 106,
+      "star_delta_7d": 106,
+      "score": 47.4,
       "labels": [
         "🌱新星"
       ],
-      "one_liner": "VRonGitHub/RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Rust.，本周 +279⭐",
-      "language": "Rust",
+      "one_liner": "bruceblay/materia-ui：，本周 +106⭐",
+      "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "rank": 37,
+      "repo": "shengshu-ai/Vidu-S3",
+      "stars": 791,
+      "star_delta_1d": 202,
+      "star_delta_7d": 202,
+      "score": 47.2,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "shengshu-ai/Vidu-S3：The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code，本周 +202⭐",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "rank": 38,
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "stars": 239437,
+      "star_delta_1d": 107,
+      "star_delta_7d": 1678,
+      "score": 47.1,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1678⭐",
+      "language": "unknown",
+      "topics": []
+    },
+    {
+      "rank": 39,
+      "repo": "mattpocock/skills",
+      "stars": 342746,
+      "star_delta_1d": 263,
+      "star_delta_7d": 5758,
+      "score": 46.9,
+      "labels": [
+        "🔥爆发中"
+      ],
+      "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5758⭐",
+      "language": "Shell",
+      "topics": []
+    },
+    {
+      "rank": 40,
+      "repo": "RX-003/g1-multiline-research",
+      "stars": 1179,
+      "star_delta_1d": 31,
+      "star_delta_7d": 778,
+      "score": 46.0,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +778⭐",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "rank": 41,
+      "repo": "liebridunin1973/meshmuse",
+      "stars": 746,
+      "star_delta_1d": 58,
+      "star_delta_7d": 313,
+      "score": 45.2,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +313⭐",
+      "language": "unknown",
       "topics": [
-        "desktop-app",
-        "discord",
-        "discord-client",
-        "egui",
-        "electron-alternative",
-        "lightweight",
-        "linux",
-        "macos",
-        "native-app",
-        "rust",
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
         "windows"
       ]
     },
     {
-      "rank": 48,
-      "repo": "vinta/awesome-python",
-      "stars": 338754,
-      "star_delta_1d": 86,
-      "star_delta_7d": 400,
-      "score": 42.5,
-      "labels": [],
-      "one_liner": "vinta/awesome-python：The definitive list that answers \"I want to do X in Python, which tool should I ，本周 +400⭐",
-      "language": "Python",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "python",
-        "python-frameworks",
-        "python-libraries",
-        "python-tools"
-      ]
-    },
-    {
-      "rank": 49,
-      "repo": "DimitriFourny/vibeOS",
-      "stars": 887,
-      "star_delta_1d": 19,
-      "star_delta_7d": 507,
-      "score": 42.1,
+      "rank": 42,
+      "repo": "nvdriver/nvdriver-windows",
+      "stars": 873,
+      "star_delta_1d": 39,
+      "star_delta_7d": 527,
+      "score": 44.3,
       "labels": [
         "🌱新星"
       ],
-      "one_liner": "DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep，本周 +507⭐",
+      "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +527⭐",
       "language": "Rust",
-      "topics": []
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ]
     },
     {
-      "rank": 50,
+      "rank": 43,
+      "repo": "aporiafox/AI-Xue",
+      "stars": 686,
+      "star_delta_1d": 75,
+      "star_delta_7d": 268,
+      "score": 44.0,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +268⭐",
+      "language": "Typst",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ]
+    },
+    {
+      "rank": 44,
+      "repo": "righrasliastif1987/quadsmith",
+      "stars": 607,
+      "star_delta_1d": 73,
+      "star_delta_7d": 73,
+      "score": 43.4,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "righrasliastif1987/quadsmith：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"<，本周 +73⭐",
+      "language": "unknown",
+      "topics": [
+        "blender",
+        "games"
+      ]
+    },
+    {
+      "rank": 45,
+      "repo": "peroroti1973/biomewright",
+      "stars": 610,
+      "star_delta_1d": 71,
+      "star_delta_7d": 71,
+      "score": 43.1,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "peroroti1973/biomewright：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%，本周 +71⭐",
+      "language": "unknown",
+      "topics": [
+        "blender",
+        "dev",
+        "games",
+        "network"
+      ]
+    },
+    {
+      "rank": 46,
       "repo": "EbookFoundation/free-programming-books",
-      "stars": 403458,
+      "stars": 403484,
       "star_delta_1d": 26,
-      "star_delta_7d": 582,
-      "score": 42.0,
+      "star_delta_7d": 608,
+      "score": 43.1,
       "labels": [],
-      "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +582⭐",
+      "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +608⭐",
       "language": "Python",
       "topics": [
         "books",
@@ -1063,6 +975,85 @@
         "list",
         "resource"
       ]
+    },
+    {
+      "rank": 47,
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "stars": 1223,
+      "star_delta_1d": 9,
+      "star_delta_7d": 817,
+      "score": 42.7,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +817⭐",
+      "language": "unknown",
+      "topics": []
+    },
+    {
+      "rank": 48,
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "stars": 610,
+      "star_delta_1d": 69,
+      "star_delta_7d": 69,
+      "score": 42.7,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick faces o，本周 +69⭐",
+      "language": "unknown",
+      "topics": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "free-api",
+        "game-assets",
+        "generative-ai",
+        "inpainting",
+        "no-api-key",
+        "pbr-materials",
+        "stable-diffusion",
+        "texture-generation",
+        "texture-projection",
+        "windows"
+      ]
+    },
+    {
+      "rank": 49,
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1409,
+      "star_delta_1d": 14,
+      "star_delta_7d": 613,
+      "score": 42.5,
+      "labels": [
+        "🌱新星"
+      ],
+      "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +613⭐",
+      "language": "HTML",
+      "topics": []
+    },
+    {
+      "rank": 50,
+      "repo": "ossu/computer-science",
+      "stars": 212391,
+      "star_delta_1d": 8,
+      "star_delta_7d": 659,
+      "score": 42.4,
+      "labels": [],
+      "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +659⭐",
+      "language": "HTML",
+      "topics": [
+        "awesome-list",
+        "computer-science",
+        "courses",
+        "curriculum"
+      ]
     }
   ],
   "stats": {
@@ -1070,79 +1061,29 @@
       {
         "rank": 1,
         "repo": "larpcity/larp",
-        "stars": 10553,
-        "star_delta_1d": 1128,
-        "star_delta_7d": 3656,
-        "score": 74.8,
+        "stars": 11463,
+        "star_delta_1d": 910,
+        "star_delta_7d": 4566,
+        "score": 74.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +3656⭐",
+        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +4566⭐",
         "language": "HLSL",
         "topics": []
       },
       {
-        "rank": 5,
-        "repo": "HKUDS/Game-Anything",
-        "stars": 3184,
-        "star_delta_1d": 719,
-        "star_delta_7d": 2706,
-        "score": 64.1,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2706⭐",
-        "language": "JavaScript",
-        "topics": [
-          "agentic-ai",
-          "ai-agents",
-          "browser-games",
-          "edtech",
-          "game-based-learning",
-          "game-development",
-          "game-generation",
-          "llm",
-          "reinforcement-learning",
-          "rl-environment"
-        ]
-      },
-      {
-        "rank": 4,
-        "repo": "wrong-nebula/sculta",
-        "stars": 13380,
-        "star_delta_1d": 588,
-        "star_delta_7d": 588,
-        "score": 65.2,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo，本周 +588⭐",
-        "language": "Rust",
-        "topics": [
-          "3d",
-          "3mf",
-          "ai-agents",
-          "cad",
-          "gltf",
-          "mcp",
-          "rust",
-          "step"
-        ]
-      },
-      {
-        "rank": 16,
+        "rank": 14,
         "repo": "morluto/rea",
-        "stars": 493103,
-        "star_delta_1d": 516,
-        "star_delta_7d": 7317,
-        "score": 57.8,
+        "stars": 493478,
+        "star_delta_1d": 375,
+        "star_delta_7d": 7692,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7317⭐",
+        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7692⭐",
         "language": "TypeScript",
         "topics": [
           "agent-skills",
@@ -1168,59 +1109,16 @@
         ]
       },
       {
-        "rank": 6,
-        "repo": "MiniMax-AI/MFlashKV",
-        "stars": 2113,
-        "star_delta_1d": 515,
-        "star_delta_7d": 1533,
-        "score": 63.3,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1533⭐",
-        "language": "C++",
-        "topics": []
-      },
-      {
-        "rank": 30,
-        "repo": "sai2fast/zword",
-        "stars": 804,
-        "star_delta_1d": 415,
-        "star_delta_7d": 415,
-        "score": 52.3,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +415⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 38,
-        "repo": "mattpocock/skills",
-        "stars": 342483,
-        "star_delta_1d": 402,
-        "star_delta_7d": 5495,
-        "score": 46.7,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5495⭐",
-        "language": "Shell",
-        "topics": []
-      },
-      {
-        "rank": 17,
+        "rank": 15,
         "repo": "affaan-m/ECC",
-        "stars": 318963,
-        "star_delta_1d": 390,
-        "star_delta_7d": 4645,
-        "score": 57.7,
+        "stars": 319314,
+        "star_delta_1d": 351,
+        "star_delta_7d": 4996,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4645⭐",
+        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4996⭐",
         "language": "JavaScript",
         "topics": [
           "ai-agents",
@@ -1234,31 +1132,138 @@
         ]
       },
       {
-        "rank": 9,
-        "repo": "mxhm11cr/WSM",
-        "stars": 5456,
-        "star_delta_1d": 344,
-        "star_delta_7d": 4783,
-        "score": 61.2,
+        "rank": 2,
+        "repo": "wrong-nebula/sculta",
+        "stars": 13685,
+        "star_delta_1d": 305,
+        "star_delta_7d": 893,
+        "score": 71.9,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4783⭐",
+        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative ，本周 +893⭐",
+        "language": "Rust",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ]
+      },
+      {
+        "rank": 13,
+        "repo": "sai2fast/zword",
+        "stars": 1090,
+        "star_delta_1d": 286,
+        "star_delta_7d": 701,
+        "score": 58.0,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +701⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 4,
+        "repo": "HKUDS/Game-Anything",
+        "stars": 3454,
+        "star_delta_1d": 270,
+        "star_delta_7d": 2976,
+        "score": 64.3,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2976⭐",
+        "language": "JavaScript",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm",
+          "reinforcement-learning",
+          "rl-environment"
+        ]
+      },
+      {
+        "rank": 39,
+        "repo": "mattpocock/skills",
+        "stars": 342746,
+        "star_delta_1d": 263,
+        "star_delta_7d": 5758,
+        "score": 46.9,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5758⭐",
+        "language": "Shell",
+        "topics": []
+      },
+      {
+        "rank": 30,
+        "repo": "QwinkleTee/fastsh",
+        "stars": 727,
+        "star_delta_1d": 243,
+        "star_delta_7d": 243,
+        "score": 50.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in，本周 +243⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 37,
+        "repo": "shengshu-ai/Vidu-S3",
+        "stars": 791,
+        "star_delta_1d": 202,
+        "star_delta_7d": 202,
+        "score": 47.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "shengshu-ai/Vidu-S3：The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code，本周 +202⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 7,
+        "repo": "mxhm11cr/WSM",
+        "stars": 5649,
+        "star_delta_1d": 193,
+        "star_delta_7d": 4976,
+        "score": 61.1,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4976⭐",
         "language": "C++",
         "topics": []
       },
       {
-        "rank": 14,
+        "rank": 9,
         "repo": "DietrichGebert/ponytail",
-        "stars": 206943,
-        "star_delta_1d": 283,
-        "star_delta_7d": 4193,
-        "score": 59.0,
+        "stars": 207132,
+        "star_delta_1d": 189,
+        "star_delta_7d": 4382,
+        "score": 59.2,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4193⭐",
+        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4382⭐",
         "language": "JavaScript",
         "topics": [
           "agent-skills",
@@ -1274,65 +1279,16 @@
         ]
       },
       {
-        "rank": 28,
-        "repo": "datawhalechina/how-agentic",
-        "stars": 1101,
-        "star_delta_1d": 279,
-        "star_delta_7d": 515,
-        "score": 54.9,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +515⭐",
-        "language": "Python",
-        "topics": []
-      },
-      {
-        "rank": 34,
-        "repo": "liebridunin1973/meshmuse",
-        "stars": 688,
-        "star_delta_1d": 255,
-        "star_delta_7d": 255,
-        "score": 49.7,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +255⭐",
-        "language": "unknown",
-        "topics": [
-          "3d-modeling",
-          "ai-3d",
-          "ai-assistant",
-          "automation",
-          "blender",
-          "blender-addon",
-          "blender-extension",
-          "creative-tools",
-          "lighting",
-          "llm",
-          "local-llm",
-          "materials",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol",
-          "procedural-modeling",
-          "scene-generation",
-          "text-to-3d",
-          "windows"
-        ]
-      },
-      {
-        "rank": 23,
+        "rank": 17,
         "repo": "obra/superpowers",
-        "stars": 334735,
-        "star_delta_1d": 252,
-        "star_delta_7d": 3235,
-        "score": 56.9,
+        "stars": 334914,
+        "star_delta_1d": 179,
+        "star_delta_7d": 3414,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3235⭐",
+        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3414⭐",
         "language": "Shell",
         "topics": [
           "ai",
@@ -1346,51 +1302,31 @@
         ]
       },
       {
-        "rank": 10,
-        "repo": "xikhar/pixelcore",
-        "stars": 1736,
-        "star_delta_1d": 243,
-        "star_delta_7d": 1344,
-        "score": 60.6,
+        "rank": 5,
+        "repo": "MiniMax-AI/MFlashKV",
+        "stars": 2289,
+        "star_delta_1d": 176,
+        "star_delta_7d": 1709,
+        "score": 62.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1344⭐",
-        "language": "JavaScript",
+        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1709⭐",
+        "language": "C++",
         "topics": []
       },
       {
-        "rank": 2,
-        "repo": "deepseek-ai/deepseek-harness",
-        "stars": 292201,
-        "star_delta_1d": 237,
-        "star_delta_7d": 2558,
-        "score": 66.5,
-        "labels": [
-          "🔥爆发中",
-          "🏢大厂背书"
-        ],
-        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2558⭐",
-        "language": "TypeScript",
-        "topics": [
-          "ai-agents",
-          "cordis",
-          "dsh",
-          "dsh-plugin"
-        ]
-      },
-      {
-        "rank": 20,
+        "rank": 19,
         "repo": "sindresorhus/awesome",
-        "stars": 549338,
-        "star_delta_1d": 211,
-        "star_delta_7d": 3496,
-        "score": 57.0,
+        "stars": 549510,
+        "star_delta_1d": 172,
+        "star_delta_7d": 3668,
+        "score": 57.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3496⭐",
+        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3668⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -1401,44 +1337,123 @@
         ]
       },
       {
-        "rank": 18,
-        "repo": "atomsprout/vphone-windows",
-        "stars": 1164,
-        "star_delta_1d": 207,
-        "star_delta_7d": 694,
-        "score": 57.5,
+        "rank": 8,
+        "repo": "xikhar/pixelcore",
+        "stars": 1884,
+        "star_delta_1d": 148,
+        "star_delta_7d": 1492,
+        "score": 60.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +694⭐",
-        "language": "PowerShell",
-        "topics": [
-          "arm64",
-          "emulator",
-          "ios",
-          "iphone",
-          "metal",
-          "qemu",
-          "reverse-engineering",
-          "tcg",
-          "virtualization",
-          "vphone",
-          "vulkan",
-          "windows"
-        ]
+        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1492⭐",
+        "language": "JavaScript",
+        "topics": []
       },
       {
-        "rank": 13,
-        "repo": "firecrawl/firecrawl",
-        "stars": 218198,
-        "star_delta_1d": 193,
-        "star_delta_7d": 3910,
-        "score": 59.2,
+        "rank": 38,
+        "repo": "multica-ai/andrej-karpathy-skills",
+        "stars": 239437,
+        "star_delta_1d": 107,
+        "star_delta_7d": 1678,
+        "score": 47.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +3910⭐",
+        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1678⭐",
+        "language": "unknown",
+        "topics": []
+      },
+      {
+        "rank": 36,
+        "repo": "bruceblay/materia-ui",
+        "stars": 528,
+        "star_delta_1d": 106,
+        "star_delta_7d": 106,
+        "score": 47.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "bruceblay/materia-ui：，本周 +106⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 28,
+        "repo": "anthropics/skills",
+        "stars": 205826,
+        "star_delta_1d": 105,
+        "star_delta_7d": 2699,
+        "score": 50.9,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2699⭐",
+        "language": "Python",
+        "topics": [
+          "agent-skills"
+        ]
+      },
+      {
+        "rank": 16,
+        "repo": "NousResearch/hermes-agent",
+        "stars": 269255,
+        "star_delta_1d": 104,
+        "star_delta_7d": 1783,
+        "score": 57.5,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1783⭐",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ]
+      },
+      {
+        "rank": 3,
+        "repo": "deepseek-ai/deepseek-harness",
+        "stars": 292302,
+        "star_delta_1d": 101,
+        "star_delta_7d": 2659,
+        "score": 66.7,
+        "labels": [
+          "🔥爆发中",
+          "🏢大厂背书"
+        ],
+        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2659⭐",
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "cordis",
+          "dsh",
+          "dsh-plugin"
+        ]
+      },
+      {
+        "rank": 10,
+        "repo": "firecrawl/firecrawl",
+        "stars": 218292,
+        "star_delta_1d": 94,
+        "star_delta_7d": 4004,
+        "score": 58.6,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +4004⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -1463,94 +1478,44 @@
         ]
       },
       {
-        "rank": 41,
-        "repo": "aporiafox/AI-Xue",
-        "stars": 611,
-        "star_delta_1d": 193,
-        "star_delta_7d": 193,
-        "score": 45.7,
+        "rank": 20,
+        "repo": "atomsprout/vphone-windows",
+        "stars": 1251,
+        "star_delta_1d": 87,
+        "star_delta_7d": 781,
+        "score": 55.8,
         "labels": [
+          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +193⭐",
-        "language": "Typst",
+        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +781⭐",
+        "language": "PowerShell",
         "topics": [
-          "ai",
-          "chinese",
-          "education",
-          "high-school",
-          "llm",
-          "textbook",
-          "typst"
+          "arm64",
+          "emulator",
+          "ios",
+          "iphone",
+          "metal",
+          "qemu",
+          "reverse-engineering",
+          "tcg",
+          "virtualization",
+          "vphone",
+          "vulkan",
+          "windows"
         ]
       },
       {
-        "rank": 32,
-        "repo": "anthropics/skills",
-        "stars": 205721,
-        "star_delta_1d": 170,
-        "star_delta_7d": 2594,
-        "score": 50.7,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2594⭐",
-        "language": "Python",
-        "topics": [
-          "agent-skills"
-        ]
-      },
-      {
-        "rank": 22,
-        "repo": "avelino/awesome-go",
-        "stars": 198386,
-        "star_delta_1d": 167,
-        "star_delta_7d": 1353,
-        "score": 57.0,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1353⭐",
-        "language": "Go",
-        "topics": [
-          "awesome",
-          "awesome-list",
-          "go",
-          "golang",
-          "golang-library",
-          "hacktoberfest"
-        ]
-      },
-      {
-        "rank": 39,
-        "repo": "521xueweihan/HelloGitHub",
-        "stars": 193802,
-        "star_delta_1d": 142,
-        "star_delta_7d": 1437,
-        "score": 46.3,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "521xueweihan/HelloGitHub：:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source proj，本周 +1437⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "github",
-          "hellogithub",
-          "python"
-        ]
-      },
-      {
-        "rank": 12,
+        "rank": 18,
         "repo": "yt-dlp/yt-dlp",
-        "stars": 213846,
-        "star_delta_1d": 139,
-        "star_delta_7d": 1738,
-        "score": 59.3,
+        "stars": 213930,
+        "star_delta_1d": 84,
+        "star_delta_7d": 1822,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1738⭐",
+        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1822⭐",
         "language": "Python",
         "topics": [
           "cli",
@@ -1563,17 +1528,16 @@
         ]
       },
       {
-        "rank": 29,
+        "rank": 24,
         "repo": "EL4CTEO/rust-blender-mcp",
-        "stars": 890,
-        "star_delta_1d": 127,
-        "star_delta_7d": 560,
-        "score": 54.8,
+        "stars": 972,
+        "star_delta_1d": 82,
+        "star_delta_7d": 642,
+        "score": 53.1,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +560⭐",
+        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +642⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -1594,58 +1558,16 @@
         ]
       },
       {
-        "rank": 19,
-        "repo": "NousResearch/hermes-agent",
-        "stars": 269151,
-        "star_delta_1d": 116,
-        "star_delta_7d": 1679,
-        "score": 57.2,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1679⭐",
-        "language": "Python",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-agents",
-          "anthropic",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "codex",
-          "hermes",
-          "hermes-agent",
-          "llm",
-          "nous-research",
-          "openai"
-        ]
-      },
-      {
-        "rank": 11,
-        "repo": "anomalyco/opencode",
-        "stars": 231761,
-        "star_delta_1d": 112,
-        "star_delta_7d": 1337,
-        "score": 60.0,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1337⭐",
-        "language": "TypeScript",
-        "topics": []
-      },
-      {
         "rank": 25,
         "repo": "awesome-selfhosted/awesome-selfhosted",
-        "stars": 344277,
-        "star_delta_1d": 111,
-        "star_delta_7d": 2038,
-        "score": 56.0,
+        "stars": 344353,
+        "star_delta_1d": 76,
+        "star_delta_7d": 2114,
+        "score": 52.8,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2038⭐",
+        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2114⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -1659,16 +1581,187 @@
         ]
       },
       {
-        "rank": 15,
-        "repo": "trimstray/the-book-of-secret-knowledge",
-        "stars": 264479,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1661,
-        "score": 57.9,
+        "rank": 43,
+        "repo": "aporiafox/AI-Xue",
+        "stars": 686,
+        "star_delta_1d": 75,
+        "star_delta_7d": 268,
+        "score": 44.0,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +268⭐",
+        "language": "Typst",
+        "topics": [
+          "ai",
+          "chinese",
+          "education",
+          "high-school",
+          "llm",
+          "textbook",
+          "typst"
+        ]
+      },
+      {
+        "rank": 44,
+        "repo": "righrasliastif1987/quadsmith",
+        "stars": 607,
+        "star_delta_1d": 73,
+        "star_delta_7d": 73,
+        "score": 43.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "righrasliastif1987/quadsmith：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"<，本周 +73⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "games"
+        ]
+      },
+      {
+        "rank": 22,
+        "repo": "public-apis/public-apis",
+        "stars": 503713,
+        "star_delta_1d": 71,
+        "star_delta_7d": 1310,
+        "score": 54.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1661⭐",
+        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1310⭐",
+        "language": "Python",
+        "topics": [
+          "api",
+          "apis",
+          "dataset",
+          "development",
+          "free",
+          "list",
+          "lists",
+          "open-source",
+          "public",
+          "public-api",
+          "public-apis",
+          "resources",
+          "software"
+        ]
+      },
+      {
+        "rank": 45,
+        "repo": "peroroti1973/biomewright",
+        "stars": 610,
+        "star_delta_1d": 71,
+        "star_delta_7d": 71,
+        "score": 43.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "peroroti1973/biomewright：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%，本周 +71⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "dev",
+          "games",
+          "network"
+        ]
+      },
+      {
+        "rank": 6,
+        "repo": "openai/mcpfs",
+        "stars": 3163,
+        "star_delta_1d": 70,
+        "star_delta_7d": 2716,
+        "score": 61.9,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星",
+          "🏢大厂背书"
+        ],
+        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2716⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 48,
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "stars": 610,
+        "star_delta_1d": 69,
+        "star_delta_7d": 69,
+        "score": 42.7,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick faces o，本周 +69⭐",
+        "language": "unknown",
+        "topics": [
+          "3d-modeling",
+          "3d-sculpting",
+          "ai",
+          "ai-materials",
+          "ai-texturing",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "free-api",
+          "game-assets",
+          "generative-ai",
+          "inpainting",
+          "no-api-key",
+          "pbr-materials",
+          "stable-diffusion",
+          "texture-generation",
+          "texture-projection",
+          "windows"
+        ]
+      },
+      {
+        "rank": 27,
+        "repo": "codecrafters-io/build-your-own-x",
+        "stars": 568131,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1382,
+        "score": 51.2,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1382⭐",
+        "language": "Markdown",
+        "topics": [
+          "awesome-list",
+          "free",
+          "programming",
+          "tutorial-code",
+          "tutorial-exercises",
+          "tutorials"
+        ]
+      },
+      {
+        "rank": 21,
+        "repo": "anomalyco/opencode",
+        "stars": 231826,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1402,
+        "score": 55.3,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1402⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 26,
+        "repo": "trimstray/the-book-of-secret-knowledge",
+        "stars": 264540,
+        "star_delta_1d": 61,
+        "star_delta_7d": 1722,
+        "score": 52.6,
+        "labels": [
+          "🔥爆发中"
+        ],
+        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1722⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -1693,266 +1786,62 @@
         ]
       },
       {
-        "rank": 37,
-        "repo": "multica-ai/andrej-karpathy-skills",
-        "stars": 239330,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1571,
-        "score": 46.8,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1571⭐",
-        "language": "unknown",
-        "topics": []
-      },
-      {
-        "rank": 26,
-        "repo": "codecrafters-io/build-your-own-x",
-        "stars": 568066,
-        "star_delta_1d": 99,
-        "star_delta_7d": 1317,
-        "score": 55.7,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1317⭐",
-        "language": "Markdown",
-        "topics": [
-          "awesome-list",
-          "free",
-          "programming",
-          "tutorial-code",
-          "tutorial-exercises",
-          "tutorials"
-        ]
-      },
-      {
-        "rank": 3,
-        "repo": "openai/mcpfs",
-        "stars": 3093,
-        "star_delta_1d": 94,
-        "star_delta_7d": 2646,
-        "score": 65.3,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星",
-          "🏢大厂背书"
-        ],
-        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2646⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 31,
-        "repo": "nvdriver/nvdriver-windows",
-        "stars": 834,
-        "star_delta_1d": 94,
-        "star_delta_7d": 488,
-        "score": 51.8,
+        "rank": 33,
+        "repo": "datawhalechina/how-agentic",
+        "stars": 1161,
+        "star_delta_1d": 60,
+        "star_delta_7d": 575,
+        "score": 48.1,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +488⭐",
-        "language": "Rust",
+        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +575⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 41,
+        "repo": "liebridunin1973/meshmuse",
+        "stars": 746,
+        "star_delta_1d": 58,
+        "star_delta_7d": 313,
+        "score": 45.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +313⭐",
+        "language": "unknown",
         "topics": [
-          "driver",
-          "gpu",
-          "no-std",
-          "nvdriver",
-          "open-source",
-          "rust",
-          "wddm",
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "lighting",
+          "llm",
+          "local-llm",
+          "materials",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "procedural-modeling",
+          "scene-generation",
+          "text-to-3d",
           "windows"
         ]
       },
       {
-        "rank": 21,
-        "repo": "public-apis/public-apis",
-        "stars": 503642,
-        "star_delta_1d": 90,
-        "star_delta_7d": 1239,
-        "score": 57.0,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1239⭐",
-        "language": "Python",
-        "topics": [
-          "api",
-          "apis",
-          "dataset",
-          "development",
-          "free",
-          "list",
-          "lists",
-          "open-source",
-          "public",
-          "public-api",
-          "public-apis",
-          "resources",
-          "software"
-        ]
-      },
-      {
-        "rank": 48,
-        "repo": "vinta/awesome-python",
-        "stars": 338754,
-        "star_delta_1d": 86,
-        "star_delta_7d": 400,
-        "score": 42.5,
-        "labels": [],
-        "one_liner": "vinta/awesome-python：The definitive list that answers \"I want to do X in Python, which tool should I ，本周 +400⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "awesome-list",
-          "python",
-          "python-frameworks",
-          "python-libraries",
-          "python-tools"
-        ]
-      },
-      {
-        "rank": 7,
-        "repo": "microsoft/markitdown",
-        "stars": 200348,
-        "star_delta_1d": 77,
-        "star_delta_7d": 1072,
-        "score": 62.1,
-        "labels": [
-          "🔥爆发中",
-          "🏢大厂背书"
-        ],
-        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1072⭐",
-        "language": "Python",
-        "topics": [
-          "autogen",
-          "autogen-extension",
-          "langchain",
-          "markdown",
-          "microsoft-office",
-          "openai",
-          "pdf"
-        ]
-      },
-      {
-        "rank": 8,
-        "repo": "BilibiliSponsorBlock/plugin",
-        "stars": 720,
-        "star_delta_1d": 77,
-        "star_delta_7d": 321,
-        "score": 61.6,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +321⭐",
-        "language": "TypeScript",
-        "topics": []
-      },
-      {
-        "rank": 24,
-        "repo": "google-deepmind/formal-papers",
-        "stars": 1355,
-        "star_delta_1d": 71,
-        "star_delta_7d": 939,
-        "score": 56.5,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +939⭐",
-        "language": "Lean",
-        "topics": []
-      },
-      {
-        "rank": 35,
-        "repo": "RX-003/g1-multiline-research",
-        "stars": 1148,
-        "star_delta_1d": 59,
-        "star_delta_7d": 747,
-        "score": 49.6,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +747⭐",
-        "language": "Python",
-        "topics": []
-      },
-      {
-        "rank": 42,
-        "repo": "huladabang/luci-theme-maofan",
-        "stars": 704,
-        "star_delta_1d": 54,
-        "star_delta_7d": 302,
-        "score": 45.5,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "huladabang/luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘，本周 +302⭐",
-        "language": "JavaScript",
-        "topics": []
-      },
-      {
-        "rank": 33,
-        "repo": "ollama/ollama",
-        "stars": 189577,
-        "star_delta_1d": 51,
-        "star_delta_7d": 841,
-        "score": 50.2,
-        "labels": [],
-        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +841⭐",
-        "language": "Go",
-        "topics": [
-          "deepseek",
-          "gemma",
-          "glm",
-          "go",
-          "golang",
-          "gpt-oss",
-          "llama",
-          "llm",
-          "llms",
-          "minimax",
-          "mistral",
-          "muse",
-          "ollama",
-          "qwen"
-        ]
-      },
-      {
-        "rank": 46,
-        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-        "stars": 613,
-        "star_delta_1d": 51,
-        "star_delta_7d": 244,
-        "score": 43.1,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "l0K1ngg/how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释，本周 +244⭐",
-        "language": "Jupyter Notebook",
-        "topics": [
-          "chinese",
-          "deep-learning",
-          "from-scratch",
-          "gpt",
-          "llm",
-          "lora",
-          "pytorch",
-          "transformer",
-          "tutorial"
-        ]
-      },
-      {
-        "rank": 45,
+        "rank": 34,
         "repo": "n8n-io/n8n",
-        "stars": 213462,
-        "star_delta_1d": 41,
-        "star_delta_7d": 720,
-        "score": 44.8,
+        "stars": 213515,
+        "star_delta_1d": 53,
+        "star_delta_7d": 773,
+        "score": 47.6,
         "labels": [],
-        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +720⭐",
+        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +773⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -1978,73 +1867,147 @@
         ]
       },
       {
+        "rank": 11,
+        "repo": "BilibiliSponsorBlock/plugin",
+        "stars": 770,
+        "star_delta_1d": 50,
+        "star_delta_7d": 371,
+        "score": 58.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +371⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 12,
+        "repo": "microsoft/markitdown",
+        "stars": 200396,
+        "star_delta_1d": 48,
+        "star_delta_7d": 1120,
+        "score": 58.2,
+        "labels": [
+          "🏢大厂背书"
+        ],
+        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1120⭐",
+        "language": "Python",
+        "topics": [
+          "autogen",
+          "autogen-extension",
+          "langchain",
+          "markdown",
+          "microsoft-office",
+          "openai",
+          "pdf"
+        ]
+      },
+      {
+        "rank": 31,
+        "repo": "avelino/awesome-go",
+        "stars": 198431,
+        "star_delta_1d": 45,
+        "star_delta_7d": 1398,
+        "score": 49.3,
+        "labels": [],
+        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1398⭐",
+        "language": "Go",
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "go",
+          "golang",
+          "golang-library",
+          "hacktoberfest"
+        ]
+      },
+      {
+        "rank": 42,
+        "repo": "nvdriver/nvdriver-windows",
+        "stars": 873,
+        "star_delta_1d": 39,
+        "star_delta_7d": 527,
+        "score": 44.3,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +527⭐",
+        "language": "Rust",
+        "topics": [
+          "driver",
+          "gpu",
+          "no-std",
+          "nvdriver",
+          "open-source",
+          "rust",
+          "wddm",
+          "windows"
+        ]
+      },
+      {
+        "rank": 32,
+        "repo": "ollama/ollama",
+        "stars": 189612,
+        "star_delta_1d": 35,
+        "star_delta_7d": 876,
+        "score": 48.6,
+        "labels": [],
+        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +876⭐",
+        "language": "Go",
+        "topics": [
+          "deepseek",
+          "gemma",
+          "glm",
+          "go",
+          "golang",
+          "gpt-oss",
+          "llama",
+          "llm",
+          "llms",
+          "minimax",
+          "mistral",
+          "muse",
+          "ollama",
+          "qwen"
+        ]
+      },
+      {
         "rank": 40,
-        "repo": "paipiange/uncensored-nsfw-ai-zh",
-        "stars": 1395,
-        "star_delta_1d": 40,
-        "star_delta_7d": 599,
+        "repo": "RX-003/g1-multiline-research",
+        "stars": 1179,
+        "star_delta_1d": 31,
+        "star_delta_7d": 778,
         "score": 46.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +599⭐",
-        "language": "HTML",
-        "topics": []
-      },
-      {
-        "rank": 36,
-        "repo": "luka0x12/Lyra",
-        "stars": 1851,
-        "star_delta_1d": 31,
-        "star_delta_7d": 1230,
-        "score": 49.4,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1230⭐",
+        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +778⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 43,
-        "repo": "MiniMax-AI/MiniMax-M4",
-        "stars": 1214,
+        "rank": 29,
+        "repo": "google-deepmind/formal-papers",
+        "stars": 1383,
         "star_delta_1d": 28,
-        "star_delta_7d": 808,
-        "score": 45.3,
+        "star_delta_7d": 967,
+        "score": 50.7,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +808⭐",
-        "language": "unknown",
+        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +967⭐",
+        "language": "Lean",
         "topics": []
       },
       {
-        "rank": 44,
-        "repo": "ossu/computer-science",
-        "stars": 212383,
-        "star_delta_1d": 27,
-        "star_delta_7d": 651,
-        "score": 44.9,
-        "labels": [],
-        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +651⭐",
-        "language": "HTML",
-        "topics": [
-          "awesome-list",
-          "computer-science",
-          "courses",
-          "curriculum"
-        ]
-      },
-      {
-        "rank": 50,
+        "rank": 46,
         "repo": "EbookFoundation/free-programming-books",
-        "stars": 403458,
+        "stars": 403484,
         "star_delta_1d": 26,
-        "star_delta_7d": 582,
-        "score": 42.0,
+        "star_delta_7d": 608,
+        "score": 43.1,
         "labels": [],
-        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +582⭐",
+        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +608⭐",
         "language": "Python",
         "topics": [
           "books",
@@ -2055,16 +2018,44 @@
         ]
       },
       {
-        "rank": 27,
-        "repo": "seeARMS/keystone",
-        "stars": 1350,
-        "star_delta_1d": 22,
-        "star_delta_7d": 848,
-        "score": 55.0,
+        "rank": 35,
+        "repo": "luka0x12/Lyra",
+        "stars": 1868,
+        "star_delta_1d": 17,
+        "star_delta_7d": 1247,
+        "score": 47.4,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +848⭐",
+        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1247⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 49,
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "stars": 1409,
+        "star_delta_1d": 14,
+        "star_delta_7d": 613,
+        "score": 42.5,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +613⭐",
+        "language": "HTML",
+        "topics": []
+      },
+      {
+        "rank": 23,
+        "repo": "seeARMS/keystone",
+        "stars": 1364,
+        "star_delta_1d": 14,
+        "star_delta_7d": 862,
+        "score": 54.5,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +862⭐",
         "language": "Python",
         "topics": [
           "ai-key",
@@ -2090,58 +2081,49 @@
         ]
       },
       {
-        "rank": 49,
-        "repo": "DimitriFourny/vibeOS",
-        "stars": 887,
-        "star_delta_1d": 19,
-        "star_delta_7d": 507,
-        "score": 42.1,
+        "rank": 47,
+        "repo": "MiniMax-AI/MiniMax-M4",
+        "stars": 1223,
+        "star_delta_1d": 9,
+        "star_delta_7d": 817,
+        "score": 42.7,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep，本周 +507⭐",
-        "language": "Rust",
+        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +817⭐",
+        "language": "unknown",
         "topics": []
       },
       {
-        "rank": 47,
-        "repo": "VRonGitHub/RustCord",
-        "stars": 709,
-        "star_delta_1d": 15,
-        "star_delta_7d": 279,
-        "score": 42.8,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "VRonGitHub/RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Rust.，本周 +279⭐",
-        "language": "Rust",
+        "rank": 50,
+        "repo": "ossu/computer-science",
+        "stars": 212391,
+        "star_delta_1d": 8,
+        "star_delta_7d": 659,
+        "score": 42.4,
+        "labels": [],
+        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +659⭐",
+        "language": "HTML",
         "topics": [
-          "desktop-app",
-          "discord",
-          "discord-client",
-          "egui",
-          "electron-alternative",
-          "lightweight",
-          "linux",
-          "macos",
-          "native-app",
-          "rust",
-          "windows"
+          "awesome-list",
+          "computer-science",
+          "courses",
+          "curriculum"
         ]
       }
     ],
     "top_week": [
       {
-        "rank": 16,
+        "rank": 14,
         "repo": "morluto/rea",
-        "stars": 493103,
-        "star_delta_1d": 516,
-        "star_delta_7d": 7317,
-        "score": 57.8,
+        "stars": 493478,
+        "star_delta_1d": 375,
+        "star_delta_7d": 7692,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7317⭐",
+        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7692⭐",
         "language": "TypeScript",
         "topics": [
           "agent-skills",
@@ -2167,45 +2149,30 @@
         ]
       },
       {
-        "rank": 38,
+        "rank": 39,
         "repo": "mattpocock/skills",
-        "stars": 342483,
-        "star_delta_1d": 402,
-        "star_delta_7d": 5495,
-        "score": 46.7,
+        "stars": 342746,
+        "star_delta_1d": 263,
+        "star_delta_7d": 5758,
+        "score": 46.9,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5495⭐",
+        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5758⭐",
         "language": "Shell",
         "topics": []
       },
       {
-        "rank": 9,
-        "repo": "mxhm11cr/WSM",
-        "stars": 5456,
-        "star_delta_1d": 344,
-        "star_delta_7d": 4783,
-        "score": 61.2,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4783⭐",
-        "language": "C++",
-        "topics": []
-      },
-      {
-        "rank": 17,
+        "rank": 15,
         "repo": "affaan-m/ECC",
-        "stars": 318963,
-        "star_delta_1d": 390,
-        "star_delta_7d": 4645,
-        "score": 57.7,
+        "stars": 319314,
+        "star_delta_1d": 351,
+        "star_delta_7d": 4996,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4645⭐",
+        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4996⭐",
         "language": "JavaScript",
         "topics": [
           "ai-agents",
@@ -2219,16 +2186,46 @@
         ]
       },
       {
-        "rank": 14,
+        "rank": 7,
+        "repo": "mxhm11cr/WSM",
+        "stars": 5649,
+        "star_delta_1d": 193,
+        "star_delta_7d": 4976,
+        "score": 61.1,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4976⭐",
+        "language": "C++",
+        "topics": []
+      },
+      {
+        "rank": 1,
+        "repo": "larpcity/larp",
+        "stars": 11463,
+        "star_delta_1d": 910,
+        "star_delta_7d": 4566,
+        "score": 74.4,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +4566⭐",
+        "language": "HLSL",
+        "topics": []
+      },
+      {
+        "rank": 9,
         "repo": "DietrichGebert/ponytail",
-        "stars": 206943,
-        "star_delta_1d": 283,
-        "star_delta_7d": 4193,
-        "score": 59.0,
+        "stars": 207132,
+        "star_delta_1d": 189,
+        "star_delta_7d": 4382,
+        "score": 59.2,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4193⭐",
+        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4382⭐",
         "language": "JavaScript",
         "topics": [
           "agent-skills",
@@ -2244,16 +2241,16 @@
         ]
       },
       {
-        "rank": 13,
+        "rank": 10,
         "repo": "firecrawl/firecrawl",
-        "stars": 218198,
-        "star_delta_1d": 193,
-        "star_delta_7d": 3910,
-        "score": 59.2,
+        "stars": 218292,
+        "star_delta_1d": 94,
+        "star_delta_7d": 4004,
+        "score": 58.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +3910⭐",
+        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +4004⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -2278,31 +2275,16 @@
         ]
       },
       {
-        "rank": 1,
-        "repo": "larpcity/larp",
-        "stars": 10553,
-        "star_delta_1d": 1128,
-        "star_delta_7d": 3656,
-        "score": 74.8,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +3656⭐",
-        "language": "HLSL",
-        "topics": []
-      },
-      {
-        "rank": 20,
+        "rank": 19,
         "repo": "sindresorhus/awesome",
-        "stars": 549338,
-        "star_delta_1d": 211,
-        "star_delta_7d": 3496,
-        "score": 57.0,
+        "stars": 549510,
+        "star_delta_1d": 172,
+        "star_delta_7d": 3668,
+        "score": 57.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3496⭐",
+        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3668⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -2313,16 +2295,16 @@
         ]
       },
       {
-        "rank": 23,
+        "rank": 17,
         "repo": "obra/superpowers",
-        "stars": 334735,
-        "star_delta_1d": 252,
-        "star_delta_7d": 3235,
-        "score": 56.9,
+        "stars": 334914,
+        "star_delta_1d": 179,
+        "star_delta_7d": 3414,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3235⭐",
+        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3414⭐",
         "language": "Shell",
         "topics": [
           "ai",
@@ -2336,17 +2318,17 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "repo": "HKUDS/Game-Anything",
-        "stars": 3184,
-        "star_delta_1d": 719,
-        "star_delta_7d": 2706,
-        "score": 64.1,
+        "stars": 3454,
+        "star_delta_1d": 270,
+        "star_delta_7d": 2976,
+        "score": 64.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2706⭐",
+        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2976⭐",
         "language": "JavaScript",
         "topics": [
           "agentic-ai",
@@ -2362,49 +2344,49 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 6,
         "repo": "openai/mcpfs",
-        "stars": 3093,
-        "star_delta_1d": 94,
-        "star_delta_7d": 2646,
-        "score": 65.3,
+        "stars": 3163,
+        "star_delta_1d": 70,
+        "star_delta_7d": 2716,
+        "score": 61.9,
         "labels": [
           "🔥爆发中",
           "🌱新星",
           "🏢大厂背书"
         ],
-        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2646⭐",
+        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2716⭐",
         "language": "Rust",
         "topics": []
       },
       {
-        "rank": 32,
+        "rank": 28,
         "repo": "anthropics/skills",
-        "stars": 205721,
-        "star_delta_1d": 170,
-        "star_delta_7d": 2594,
-        "score": 50.7,
+        "stars": 205826,
+        "star_delta_1d": 105,
+        "star_delta_7d": 2699,
+        "score": 50.9,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2594⭐",
+        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2699⭐",
         "language": "Python",
         "topics": [
           "agent-skills"
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "repo": "deepseek-ai/deepseek-harness",
-        "stars": 292201,
-        "star_delta_1d": 237,
-        "star_delta_7d": 2558,
-        "score": 66.5,
+        "stars": 292302,
+        "star_delta_1d": 101,
+        "star_delta_7d": 2659,
+        "score": 66.7,
         "labels": [
           "🔥爆发中",
           "🏢大厂背书"
         ],
-        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2558⭐",
+        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2659⭐",
         "language": "TypeScript",
         "topics": [
           "ai-agents",
@@ -2416,14 +2398,14 @@
       {
         "rank": 25,
         "repo": "awesome-selfhosted/awesome-selfhosted",
-        "stars": 344277,
-        "star_delta_1d": 111,
-        "star_delta_7d": 2038,
-        "score": 56.0,
+        "stars": 344353,
+        "star_delta_1d": 76,
+        "star_delta_7d": 2114,
+        "score": 52.8,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2038⭐",
+        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2114⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -2437,16 +2419,16 @@
         ]
       },
       {
-        "rank": 12,
+        "rank": 18,
         "repo": "yt-dlp/yt-dlp",
-        "stars": 213846,
-        "star_delta_1d": 139,
-        "star_delta_7d": 1738,
-        "score": 59.3,
+        "stars": 213930,
+        "star_delta_1d": 84,
+        "star_delta_7d": 1822,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1738⭐",
+        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1822⭐",
         "language": "Python",
         "topics": [
           "cli",
@@ -2459,16 +2441,16 @@
         ]
       },
       {
-        "rank": 19,
+        "rank": 16,
         "repo": "NousResearch/hermes-agent",
-        "stars": 269151,
-        "star_delta_1d": 116,
-        "star_delta_7d": 1679,
-        "score": 57.2,
+        "stars": 269255,
+        "star_delta_1d": 104,
+        "star_delta_7d": 1783,
+        "score": 57.5,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1679⭐",
+        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1783⭐",
         "language": "Python",
         "topics": [
           "ai",
@@ -2487,16 +2469,16 @@
         ]
       },
       {
-        "rank": 15,
+        "rank": 26,
         "repo": "trimstray/the-book-of-secret-knowledge",
-        "stars": 264479,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1661,
-        "score": 57.9,
+        "stars": 264540,
+        "star_delta_1d": 61,
+        "star_delta_7d": 1722,
+        "score": 52.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1661⭐",
+        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1722⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -2521,64 +2503,72 @@
         ]
       },
       {
-        "rank": 37,
-        "repo": "multica-ai/andrej-karpathy-skills",
-        "stars": 239330,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1571,
-        "score": 46.8,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1571⭐",
-        "language": "unknown",
-        "topics": []
-      },
-      {
-        "rank": 6,
+        "rank": 5,
         "repo": "MiniMax-AI/MFlashKV",
-        "stars": 2113,
-        "star_delta_1d": 515,
-        "star_delta_7d": 1533,
-        "score": 63.3,
+        "stars": 2289,
+        "star_delta_1d": 176,
+        "star_delta_7d": 1709,
+        "score": 62.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1533⭐",
+        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1709⭐",
         "language": "C++",
         "topics": []
       },
       {
-        "rank": 39,
-        "repo": "521xueweihan/HelloGitHub",
-        "stars": 193802,
-        "star_delta_1d": 142,
-        "star_delta_7d": 1437,
-        "score": 46.3,
+        "rank": 38,
+        "repo": "multica-ai/andrej-karpathy-skills",
+        "stars": 239437,
+        "star_delta_1d": 107,
+        "star_delta_7d": 1678,
+        "score": 47.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "521xueweihan/HelloGitHub：:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source proj，本周 +1437⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "github",
-          "hellogithub",
-          "python"
-        ]
+        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1678⭐",
+        "language": "unknown",
+        "topics": []
       },
       {
-        "rank": 22,
-        "repo": "avelino/awesome-go",
-        "stars": 198386,
-        "star_delta_1d": 167,
-        "star_delta_7d": 1353,
-        "score": 57.0,
+        "rank": 8,
+        "repo": "xikhar/pixelcore",
+        "stars": 1884,
+        "star_delta_1d": 148,
+        "star_delta_7d": 1492,
+        "score": 60.3,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1492⭐",
+        "language": "JavaScript",
+        "topics": []
+      },
+      {
+        "rank": 21,
+        "repo": "anomalyco/opencode",
+        "stars": 231826,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1402,
+        "score": 55.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1353⭐",
+        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1402⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 31,
+        "repo": "avelino/awesome-go",
+        "stars": 198431,
+        "star_delta_1d": 45,
+        "star_delta_7d": 1398,
+        "score": 49.3,
+        "labels": [],
+        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1398⭐",
         "language": "Go",
         "topics": [
           "awesome",
@@ -2590,45 +2580,16 @@
         ]
       },
       {
-        "rank": 10,
-        "repo": "xikhar/pixelcore",
-        "stars": 1736,
-        "star_delta_1d": 243,
-        "star_delta_7d": 1344,
-        "score": 60.6,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1344⭐",
-        "language": "JavaScript",
-        "topics": []
-      },
-      {
-        "rank": 11,
-        "repo": "anomalyco/opencode",
-        "stars": 231761,
-        "star_delta_1d": 112,
-        "star_delta_7d": 1337,
-        "score": 60.0,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1337⭐",
-        "language": "TypeScript",
-        "topics": []
-      },
-      {
-        "rank": 26,
+        "rank": 27,
         "repo": "codecrafters-io/build-your-own-x",
-        "stars": 568066,
-        "star_delta_1d": 99,
-        "star_delta_7d": 1317,
-        "score": 55.7,
+        "stars": 568131,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1382,
+        "score": 51.2,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1317⭐",
+        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1382⭐",
         "language": "Markdown",
         "topics": [
           "awesome-list",
@@ -2640,16 +2601,16 @@
         ]
       },
       {
-        "rank": 21,
+        "rank": 22,
         "repo": "public-apis/public-apis",
-        "stars": 503642,
-        "star_delta_1d": 90,
-        "star_delta_7d": 1239,
-        "score": 57.0,
+        "stars": 503713,
+        "star_delta_1d": 71,
+        "star_delta_7d": 1310,
+        "score": 54.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1239⭐",
+        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1310⭐",
         "language": "Python",
         "topics": [
           "api",
@@ -2668,31 +2629,30 @@
         ]
       },
       {
-        "rank": 36,
+        "rank": 35,
         "repo": "luka0x12/Lyra",
-        "stars": 1851,
-        "star_delta_1d": 31,
-        "star_delta_7d": 1230,
-        "score": 49.4,
+        "stars": 1868,
+        "star_delta_1d": 17,
+        "star_delta_7d": 1247,
+        "score": 47.4,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1230⭐",
+        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1247⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 7,
+        "rank": 12,
         "repo": "microsoft/markitdown",
-        "stars": 200348,
-        "star_delta_1d": 77,
-        "star_delta_7d": 1072,
-        "score": 62.1,
+        "stars": 200396,
+        "star_delta_1d": 48,
+        "star_delta_7d": 1120,
+        "score": 58.2,
         "labels": [
-          "🔥爆发中",
           "🏢大厂背书"
         ],
-        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1072⭐",
+        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1120⭐",
         "language": "Python",
         "topics": [
           "autogen",
@@ -2705,31 +2665,81 @@
         ]
       },
       {
-        "rank": 24,
+        "rank": 29,
         "repo": "google-deepmind/formal-papers",
-        "stars": 1355,
-        "star_delta_1d": 71,
-        "star_delta_7d": 939,
-        "score": 56.5,
+        "stars": 1383,
+        "star_delta_1d": 28,
+        "star_delta_7d": 967,
+        "score": 50.7,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +939⭐",
+        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +967⭐",
         "language": "Lean",
         "topics": []
       },
       {
-        "rank": 27,
+        "rank": 2,
+        "repo": "wrong-nebula/sculta",
+        "stars": 13685,
+        "star_delta_1d": 305,
+        "star_delta_7d": 893,
+        "score": 71.9,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative ，本周 +893⭐",
+        "language": "Rust",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ]
+      },
+      {
+        "rank": 32,
+        "repo": "ollama/ollama",
+        "stars": 189612,
+        "star_delta_1d": 35,
+        "star_delta_7d": 876,
+        "score": 48.6,
+        "labels": [],
+        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +876⭐",
+        "language": "Go",
+        "topics": [
+          "deepseek",
+          "gemma",
+          "glm",
+          "go",
+          "golang",
+          "gpt-oss",
+          "llama",
+          "llm",
+          "llms",
+          "minimax",
+          "mistral",
+          "muse",
+          "ollama",
+          "qwen"
+        ]
+      },
+      {
+        "rank": 23,
         "repo": "seeARMS/keystone",
-        "stars": 1350,
-        "star_delta_1d": 22,
-        "star_delta_7d": 848,
-        "score": 55.0,
+        "stars": 1364,
+        "star_delta_1d": 14,
+        "star_delta_7d": 862,
+        "score": 54.5,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +848⭐",
+        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +862⭐",
         "language": "Python",
         "topics": [
           "ai-key",
@@ -2755,69 +2765,70 @@
         ]
       },
       {
-        "rank": 33,
-        "repo": "ollama/ollama",
-        "stars": 189577,
-        "star_delta_1d": 51,
-        "star_delta_7d": 841,
-        "score": 50.2,
-        "labels": [],
-        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +841⭐",
-        "language": "Go",
-        "topics": [
-          "deepseek",
-          "gemma",
-          "glm",
-          "go",
-          "golang",
-          "gpt-oss",
-          "llama",
-          "llm",
-          "llms",
-          "minimax",
-          "mistral",
-          "muse",
-          "ollama",
-          "qwen"
-        ]
-      },
-      {
-        "rank": 43,
+        "rank": 47,
         "repo": "MiniMax-AI/MiniMax-M4",
-        "stars": 1214,
-        "star_delta_1d": 28,
-        "star_delta_7d": 808,
-        "score": 45.3,
+        "stars": 1223,
+        "star_delta_1d": 9,
+        "star_delta_7d": 817,
+        "score": 42.7,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +808⭐",
+        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +817⭐",
         "language": "unknown",
         "topics": []
       },
       {
-        "rank": 35,
+        "rank": 20,
+        "repo": "atomsprout/vphone-windows",
+        "stars": 1251,
+        "star_delta_1d": 87,
+        "star_delta_7d": 781,
+        "score": 55.8,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +781⭐",
+        "language": "PowerShell",
+        "topics": [
+          "arm64",
+          "emulator",
+          "ios",
+          "iphone",
+          "metal",
+          "qemu",
+          "reverse-engineering",
+          "tcg",
+          "virtualization",
+          "vphone",
+          "vulkan",
+          "windows"
+        ]
+      },
+      {
+        "rank": 40,
         "repo": "RX-003/g1-multiline-research",
-        "stars": 1148,
-        "star_delta_1d": 59,
-        "star_delta_7d": 747,
-        "score": 49.6,
+        "stars": 1179,
+        "star_delta_1d": 31,
+        "star_delta_7d": 778,
+        "score": 46.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +747⭐",
+        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +778⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 45,
+        "rank": 34,
         "repo": "n8n-io/n8n",
-        "stars": 213462,
-        "star_delta_1d": 41,
-        "star_delta_7d": 720,
-        "score": 44.8,
+        "stars": 213515,
+        "star_delta_1d": 53,
+        "star_delta_7d": 773,
+        "score": 47.6,
         "labels": [],
-        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +720⭐",
+        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +773⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -2843,42 +2854,29 @@
         ]
       },
       {
-        "rank": 18,
-        "repo": "atomsprout/vphone-windows",
-        "stars": 1164,
-        "star_delta_1d": 207,
-        "star_delta_7d": 694,
-        "score": 57.5,
+        "rank": 13,
+        "repo": "sai2fast/zword",
+        "stars": 1090,
+        "star_delta_1d": 286,
+        "star_delta_7d": 701,
+        "score": 58.0,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +694⭐",
-        "language": "PowerShell",
-        "topics": [
-          "arm64",
-          "emulator",
-          "ios",
-          "iphone",
-          "metal",
-          "qemu",
-          "reverse-engineering",
-          "tcg",
-          "virtualization",
-          "vphone",
-          "vulkan",
-          "windows"
-        ]
+        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +701⭐",
+        "language": "Rust",
+        "topics": []
       },
       {
-        "rank": 44,
+        "rank": 50,
         "repo": "ossu/computer-science",
-        "stars": 212383,
-        "star_delta_1d": 27,
-        "star_delta_7d": 651,
-        "score": 44.9,
+        "stars": 212391,
+        "star_delta_1d": 8,
+        "star_delta_7d": 659,
+        "score": 42.4,
         "labels": [],
-        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +651⭐",
+        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +659⭐",
         "language": "HTML",
         "topics": [
           "awesome-list",
@@ -2888,73 +2886,16 @@
         ]
       },
       {
-        "rank": 40,
-        "repo": "paipiange/uncensored-nsfw-ai-zh",
-        "stars": 1395,
-        "star_delta_1d": 40,
-        "star_delta_7d": 599,
-        "score": 46.0,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +599⭐",
-        "language": "HTML",
-        "topics": []
-      },
-      {
-        "rank": 4,
-        "repo": "wrong-nebula/sculta",
-        "stars": 13380,
-        "star_delta_1d": 588,
-        "star_delta_7d": 588,
-        "score": 65.2,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo，本周 +588⭐",
-        "language": "Rust",
-        "topics": [
-          "3d",
-          "3mf",
-          "ai-agents",
-          "cad",
-          "gltf",
-          "mcp",
-          "rust",
-          "step"
-        ]
-      },
-      {
-        "rank": 50,
-        "repo": "EbookFoundation/free-programming-books",
-        "stars": 403458,
-        "star_delta_1d": 26,
-        "star_delta_7d": 582,
-        "score": 42.0,
-        "labels": [],
-        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +582⭐",
-        "language": "Python",
-        "topics": [
-          "books",
-          "education",
-          "hacktoberfest",
-          "list",
-          "resource"
-        ]
-      },
-      {
-        "rank": 29,
+        "rank": 24,
         "repo": "EL4CTEO/rust-blender-mcp",
-        "stars": 890,
-        "star_delta_1d": 127,
-        "star_delta_7d": 560,
-        "score": 54.8,
+        "stars": 972,
+        "star_delta_1d": 82,
+        "star_delta_7d": 642,
+        "score": 53.1,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +560⭐",
+        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +642⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -2975,45 +2916,62 @@
         ]
       },
       {
-        "rank": 28,
-        "repo": "datawhalechina/how-agentic",
-        "stars": 1101,
-        "star_delta_1d": 279,
-        "star_delta_7d": 515,
-        "score": 54.9,
+        "rank": 49,
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "stars": 1409,
+        "star_delta_1d": 14,
+        "star_delta_7d": 613,
+        "score": 42.5,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +515⭐",
+        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +613⭐",
+        "language": "HTML",
+        "topics": []
+      },
+      {
+        "rank": 46,
+        "repo": "EbookFoundation/free-programming-books",
+        "stars": 403484,
+        "star_delta_1d": 26,
+        "star_delta_7d": 608,
+        "score": 43.1,
+        "labels": [],
+        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +608⭐",
+        "language": "Python",
+        "topics": [
+          "books",
+          "education",
+          "hacktoberfest",
+          "list",
+          "resource"
+        ]
+      },
+      {
+        "rank": 33,
+        "repo": "datawhalechina/how-agentic",
+        "stars": 1161,
+        "star_delta_1d": 60,
+        "star_delta_7d": 575,
+        "score": 48.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +575⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 49,
-        "repo": "DimitriFourny/vibeOS",
-        "stars": 887,
-        "star_delta_1d": 19,
-        "star_delta_7d": 507,
-        "score": 42.1,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep，本周 +507⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 31,
+        "rank": 42,
         "repo": "nvdriver/nvdriver-windows",
-        "stars": 834,
-        "star_delta_1d": 94,
-        "star_delta_7d": 488,
-        "score": 51.8,
+        "stars": 873,
+        "star_delta_1d": 39,
+        "star_delta_7d": 527,
+        "score": 44.3,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +488⭐",
+        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +527⭐",
         "language": "Rust",
         "topics": [
           "driver",
@@ -3027,103 +2985,30 @@
         ]
       },
       {
-        "rank": 30,
-        "repo": "sai2fast/zword",
-        "stars": 804,
-        "star_delta_1d": 415,
-        "star_delta_7d": 415,
-        "score": 52.3,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +415⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 48,
-        "repo": "vinta/awesome-python",
-        "stars": 338754,
-        "star_delta_1d": 86,
-        "star_delta_7d": 400,
-        "score": 42.5,
-        "labels": [],
-        "one_liner": "vinta/awesome-python：The definitive list that answers \"I want to do X in Python, which tool should I ，本周 +400⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "awesome-list",
-          "python",
-          "python-frameworks",
-          "python-libraries",
-          "python-tools"
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 11,
         "repo": "BilibiliSponsorBlock/plugin",
-        "stars": 720,
-        "star_delta_1d": 77,
-        "star_delta_7d": 321,
-        "score": 61.6,
+        "stars": 770,
+        "star_delta_1d": 50,
+        "star_delta_7d": 371,
+        "score": 58.2,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +321⭐",
+        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +371⭐",
         "language": "TypeScript",
         "topics": []
       },
       {
-        "rank": 42,
-        "repo": "huladabang/luci-theme-maofan",
-        "stars": 704,
-        "star_delta_1d": 54,
-        "star_delta_7d": 302,
-        "score": 45.5,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "huladabang/luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘，本周 +302⭐",
-        "language": "JavaScript",
-        "topics": []
-      },
-      {
-        "rank": 47,
-        "repo": "VRonGitHub/RustCord",
-        "stars": 709,
-        "star_delta_1d": 15,
-        "star_delta_7d": 279,
-        "score": 42.8,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "VRonGitHub/RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Rust.，本周 +279⭐",
-        "language": "Rust",
-        "topics": [
-          "desktop-app",
-          "discord",
-          "discord-client",
-          "egui",
-          "electron-alternative",
-          "lightweight",
-          "linux",
-          "macos",
-          "native-app",
-          "rust",
-          "windows"
-        ]
-      },
-      {
-        "rank": 34,
+        "rank": 41,
         "repo": "liebridunin1973/meshmuse",
-        "stars": 688,
-        "star_delta_1d": 255,
-        "star_delta_7d": 255,
-        "score": 49.7,
+        "stars": 746,
+        "star_delta_1d": 58,
+        "star_delta_7d": 313,
+        "score": 45.2,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +255⭐",
+        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +313⭐",
         "language": "unknown",
         "topics": [
           "3d-modeling",
@@ -3148,40 +3033,16 @@
         ]
       },
       {
-        "rank": 46,
-        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-        "stars": 613,
-        "star_delta_1d": 51,
-        "star_delta_7d": 244,
-        "score": 43.1,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "l0K1ngg/how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释，本周 +244⭐",
-        "language": "Jupyter Notebook",
-        "topics": [
-          "chinese",
-          "deep-learning",
-          "from-scratch",
-          "gpt",
-          "llm",
-          "lora",
-          "pytorch",
-          "transformer",
-          "tutorial"
-        ]
-      },
-      {
-        "rank": 41,
+        "rank": 43,
         "repo": "aporiafox/AI-Xue",
-        "stars": 611,
-        "star_delta_1d": 193,
-        "star_delta_7d": 193,
-        "score": 45.7,
+        "stars": 686,
+        "star_delta_1d": 75,
+        "star_delta_7d": 268,
+        "score": 44.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +193⭐",
+        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +268⭐",
         "language": "Typst",
         "topics": [
           "ai",
@@ -3191,6 +3052,118 @@
           "llm",
           "textbook",
           "typst"
+        ]
+      },
+      {
+        "rank": 30,
+        "repo": "QwinkleTee/fastsh",
+        "stars": 727,
+        "star_delta_1d": 243,
+        "star_delta_7d": 243,
+        "score": 50.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in，本周 +243⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 37,
+        "repo": "shengshu-ai/Vidu-S3",
+        "stars": 791,
+        "star_delta_1d": 202,
+        "star_delta_7d": 202,
+        "score": 47.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "shengshu-ai/Vidu-S3：The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code，本周 +202⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 36,
+        "repo": "bruceblay/materia-ui",
+        "stars": 528,
+        "star_delta_1d": 106,
+        "star_delta_7d": 106,
+        "score": 47.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "bruceblay/materia-ui：，本周 +106⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 44,
+        "repo": "righrasliastif1987/quadsmith",
+        "stars": 607,
+        "star_delta_1d": 73,
+        "star_delta_7d": 73,
+        "score": 43.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "righrasliastif1987/quadsmith：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"<，本周 +73⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "games"
+        ]
+      },
+      {
+        "rank": 45,
+        "repo": "peroroti1973/biomewright",
+        "stars": 610,
+        "star_delta_1d": 71,
+        "star_delta_7d": 71,
+        "score": 43.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "peroroti1973/biomewright：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%，本周 +71⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "dev",
+          "games",
+          "network"
+        ]
+      },
+      {
+        "rank": 48,
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "stars": 610,
+        "star_delta_1d": 69,
+        "star_delta_7d": 69,
+        "score": 42.7,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick faces o，本周 +69⭐",
+        "language": "unknown",
+        "topics": [
+          "3d-modeling",
+          "3d-sculpting",
+          "ai",
+          "ai-materials",
+          "ai-texturing",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "free-api",
+          "game-assets",
+          "generative-ai",
+          "inpainting",
+          "no-api-key",
+          "pbr-materials",
+          "stable-diffusion",
+          "texture-generation",
+          "texture-projection",
+          "windows"
         ]
       }
     ],
@@ -3198,46 +3171,30 @@
       {
         "rank": 1,
         "repo": "larpcity/larp",
-        "stars": 10553,
-        "star_delta_1d": 1128,
-        "star_delta_7d": 3656,
-        "score": 74.8,
+        "stars": 11463,
+        "star_delta_1d": 910,
+        "star_delta_7d": 4566,
+        "score": 74.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +3656⭐",
+        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +4566⭐",
         "language": "HLSL",
         "topics": []
       },
       {
-        "rank": 3,
-        "repo": "openai/mcpfs",
-        "stars": 3093,
-        "star_delta_1d": 94,
-        "star_delta_7d": 2646,
-        "score": 65.3,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星",
-          "🏢大厂背书"
-        ],
-        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2646⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 4,
+        "rank": 2,
         "repo": "wrong-nebula/sculta",
-        "stars": 13380,
-        "star_delta_1d": 588,
-        "star_delta_7d": 588,
-        "score": 65.2,
+        "stars": 13685,
+        "star_delta_1d": 305,
+        "star_delta_7d": 893,
+        "score": 71.9,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo，本周 +588⭐",
+        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative ，本周 +893⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -3251,17 +3208,17 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "repo": "HKUDS/Game-Anything",
-        "stars": 3184,
-        "star_delta_1d": 719,
-        "star_delta_7d": 2706,
-        "score": 64.1,
+        "stars": 3454,
+        "star_delta_1d": 270,
+        "star_delta_7d": 2976,
+        "score": 64.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2706⭐",
+        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2976⭐",
         "language": "JavaScript",
         "topics": [
           "agentic-ai",
@@ -3277,76 +3234,107 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "repo": "MiniMax-AI/MFlashKV",
-        "stars": 2113,
-        "star_delta_1d": 515,
-        "star_delta_7d": 1533,
-        "score": 63.3,
+        "stars": 2289,
+        "star_delta_1d": 176,
+        "star_delta_7d": 1709,
+        "score": 62.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1533⭐",
+        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1709⭐",
+        "language": "C++",
+        "topics": []
+      },
+      {
+        "rank": 6,
+        "repo": "openai/mcpfs",
+        "stars": 3163,
+        "star_delta_1d": 70,
+        "star_delta_7d": 2716,
+        "score": 61.9,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星",
+          "🏢大厂背书"
+        ],
+        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2716⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 7,
+        "repo": "mxhm11cr/WSM",
+        "stars": 5649,
+        "star_delta_1d": 193,
+        "star_delta_7d": 4976,
+        "score": 61.1,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4976⭐",
         "language": "C++",
         "topics": []
       },
       {
         "rank": 8,
-        "repo": "BilibiliSponsorBlock/plugin",
-        "stars": 720,
-        "star_delta_1d": 77,
-        "star_delta_7d": 321,
-        "score": 61.6,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +321⭐",
-        "language": "TypeScript",
-        "topics": []
-      },
-      {
-        "rank": 9,
-        "repo": "mxhm11cr/WSM",
-        "stars": 5456,
-        "star_delta_1d": 344,
-        "star_delta_7d": 4783,
-        "score": 61.2,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4783⭐",
-        "language": "C++",
-        "topics": []
-      },
-      {
-        "rank": 10,
         "repo": "xikhar/pixelcore",
-        "stars": 1736,
-        "star_delta_1d": 243,
-        "star_delta_7d": 1344,
-        "score": 60.6,
+        "stars": 1884,
+        "star_delta_1d": 148,
+        "star_delta_7d": 1492,
+        "score": 60.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1344⭐",
+        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1492⭐",
         "language": "JavaScript",
         "topics": []
       },
       {
-        "rank": 18,
-        "repo": "atomsprout/vphone-windows",
-        "stars": 1164,
-        "star_delta_1d": 207,
-        "star_delta_7d": 694,
-        "score": 57.5,
+        "rank": 11,
+        "repo": "BilibiliSponsorBlock/plugin",
+        "stars": 770,
+        "star_delta_1d": 50,
+        "star_delta_7d": 371,
+        "score": 58.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +371⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 13,
+        "repo": "sai2fast/zword",
+        "stars": 1090,
+        "star_delta_1d": 286,
+        "star_delta_7d": 701,
+        "score": 58.0,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +694⭐",
+        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +701⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 20,
+        "repo": "atomsprout/vphone-windows",
+        "stars": 1251,
+        "star_delta_1d": 87,
+        "star_delta_7d": 781,
+        "score": 55.8,
+        "labels": [
+          "🔥爆发中",
+          "🌱新星"
+        ],
+        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +781⭐",
         "language": "PowerShell",
         "topics": [
           "arm64",
@@ -3364,31 +3352,16 @@
         ]
       },
       {
-        "rank": 24,
-        "repo": "google-deepmind/formal-papers",
-        "stars": 1355,
-        "star_delta_1d": 71,
-        "star_delta_7d": 939,
-        "score": 56.5,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +939⭐",
-        "language": "Lean",
-        "topics": []
-      },
-      {
-        "rank": 27,
+        "rank": 23,
         "repo": "seeARMS/keystone",
-        "stars": 1350,
-        "star_delta_1d": 22,
-        "star_delta_7d": 848,
-        "score": 55.0,
+        "stars": 1364,
+        "star_delta_1d": 14,
+        "star_delta_7d": 862,
+        "score": 54.5,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +848⭐",
+        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +862⭐",
         "language": "Python",
         "topics": [
           "ai-key",
@@ -3414,32 +3387,16 @@
         ]
       },
       {
-        "rank": 28,
-        "repo": "datawhalechina/how-agentic",
-        "stars": 1101,
-        "star_delta_1d": 279,
-        "star_delta_7d": 515,
-        "score": 54.9,
-        "labels": [
-          "🔥爆发中",
-          "🌱新星"
-        ],
-        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +515⭐",
-        "language": "Python",
-        "topics": []
-      },
-      {
-        "rank": 29,
+        "rank": 24,
         "repo": "EL4CTEO/rust-blender-mcp",
-        "stars": 890,
-        "star_delta_1d": 127,
-        "star_delta_7d": 560,
-        "score": 54.8,
+        "stars": 972,
+        "star_delta_1d": 82,
+        "star_delta_7d": 642,
+        "score": 53.1,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +560⭐",
+        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +642⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -3460,53 +3417,114 @@
         ]
       },
       {
-        "rank": 30,
-        "repo": "sai2fast/zword",
-        "stars": 804,
-        "star_delta_1d": 415,
-        "star_delta_7d": 415,
-        "score": 52.3,
+        "rank": 29,
+        "repo": "google-deepmind/formal-papers",
+        "stars": 1383,
+        "star_delta_1d": 28,
+        "star_delta_7d": 967,
+        "score": 50.7,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +415⭐",
+        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +967⭐",
+        "language": "Lean",
+        "topics": []
+      },
+      {
+        "rank": 30,
+        "repo": "QwinkleTee/fastsh",
+        "stars": 727,
+        "star_delta_1d": 243,
+        "star_delta_7d": 243,
+        "score": 50.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in，本周 +243⭐",
         "language": "Rust",
         "topics": []
       },
       {
-        "rank": 31,
-        "repo": "nvdriver/nvdriver-windows",
-        "stars": 834,
-        "star_delta_1d": 94,
-        "star_delta_7d": 488,
-        "score": 51.8,
+        "rank": 33,
+        "repo": "datawhalechina/how-agentic",
+        "stars": 1161,
+        "star_delta_1d": 60,
+        "star_delta_7d": 575,
+        "score": 48.1,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +488⭐",
-        "language": "Rust",
-        "topics": [
-          "driver",
-          "gpu",
-          "no-std",
-          "nvdriver",
-          "open-source",
-          "rust",
-          "wddm",
-          "windows"
-        ]
+        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +575⭐",
+        "language": "Python",
+        "topics": []
       },
       {
-        "rank": 34,
-        "repo": "liebridunin1973/meshmuse",
-        "stars": 688,
-        "star_delta_1d": 255,
-        "star_delta_7d": 255,
-        "score": 49.7,
+        "rank": 35,
+        "repo": "luka0x12/Lyra",
+        "stars": 1868,
+        "star_delta_1d": 17,
+        "star_delta_7d": 1247,
+        "score": 47.4,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +255⭐",
+        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1247⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 36,
+        "repo": "bruceblay/materia-ui",
+        "stars": 528,
+        "star_delta_1d": 106,
+        "star_delta_7d": 106,
+        "score": 47.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "bruceblay/materia-ui：，本周 +106⭐",
+        "language": "TypeScript",
+        "topics": []
+      },
+      {
+        "rank": 37,
+        "repo": "shengshu-ai/Vidu-S3",
+        "stars": 791,
+        "star_delta_1d": 202,
+        "star_delta_7d": 202,
+        "score": 47.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "shengshu-ai/Vidu-S3：The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code，本周 +202⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 40,
+        "repo": "RX-003/g1-multiline-research",
+        "stars": 1179,
+        "star_delta_1d": 31,
+        "star_delta_7d": 778,
+        "score": 46.0,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +778⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 41,
+        "repo": "liebridunin1973/meshmuse",
+        "stars": 746,
+        "star_delta_1d": 58,
+        "star_delta_7d": 313,
+        "score": 45.2,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +313⭐",
         "language": "unknown",
         "topics": [
           "3d-modeling",
@@ -3531,58 +3549,39 @@
         ]
       },
       {
-        "rank": 35,
-        "repo": "RX-003/g1-multiline-research",
-        "stars": 1148,
-        "star_delta_1d": 59,
-        "star_delta_7d": 747,
-        "score": 49.6,
+        "rank": 42,
+        "repo": "nvdriver/nvdriver-windows",
+        "stars": 873,
+        "star_delta_1d": 39,
+        "star_delta_7d": 527,
+        "score": 44.3,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +747⭐",
-        "language": "Python",
-        "topics": []
+        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +527⭐",
+        "language": "Rust",
+        "topics": [
+          "driver",
+          "gpu",
+          "no-std",
+          "nvdriver",
+          "open-source",
+          "rust",
+          "wddm",
+          "windows"
+        ]
       },
       {
-        "rank": 36,
-        "repo": "luka0x12/Lyra",
-        "stars": 1851,
-        "star_delta_1d": 31,
-        "star_delta_7d": 1230,
-        "score": 49.4,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1230⭐",
-        "language": "Python",
-        "topics": []
-      },
-      {
-        "rank": 40,
-        "repo": "paipiange/uncensored-nsfw-ai-zh",
-        "stars": 1395,
-        "star_delta_1d": 40,
-        "star_delta_7d": 599,
-        "score": 46.0,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +599⭐",
-        "language": "HTML",
-        "topics": []
-      },
-      {
-        "rank": 41,
+        "rank": 43,
         "repo": "aporiafox/AI-Xue",
-        "stars": 611,
-        "star_delta_1d": 193,
-        "star_delta_7d": 193,
-        "score": 45.7,
+        "stars": 686,
+        "star_delta_1d": 75,
+        "star_delta_7d": 268,
+        "score": 44.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +193⭐",
+        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +268⭐",
         "language": "Typst",
         "topics": [
           "ai",
@@ -3595,110 +3594,116 @@
         ]
       },
       {
-        "rank": 42,
-        "repo": "huladabang/luci-theme-maofan",
-        "stars": 704,
-        "star_delta_1d": 54,
-        "star_delta_7d": 302,
-        "score": 45.5,
+        "rank": 44,
+        "repo": "righrasliastif1987/quadsmith",
+        "stars": 607,
+        "star_delta_1d": 73,
+        "star_delta_7d": 73,
+        "score": 43.4,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "huladabang/luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘，本周 +302⭐",
-        "language": "JavaScript",
-        "topics": []
-      },
-      {
-        "rank": 43,
-        "repo": "MiniMax-AI/MiniMax-M4",
-        "stars": 1214,
-        "star_delta_1d": 28,
-        "star_delta_7d": 808,
-        "score": 45.3,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +808⭐",
+        "one_liner": "righrasliastif1987/quadsmith：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"<，本周 +73⭐",
         "language": "unknown",
-        "topics": []
+        "topics": [
+          "blender",
+          "games"
+        ]
       },
       {
-        "rank": 46,
-        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-        "stars": 613,
-        "star_delta_1d": 51,
-        "star_delta_7d": 244,
+        "rank": 45,
+        "repo": "peroroti1973/biomewright",
+        "stars": 610,
+        "star_delta_1d": 71,
+        "star_delta_7d": 71,
         "score": 43.1,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "l0K1ngg/how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释，本周 +244⭐",
-        "language": "Jupyter Notebook",
+        "one_liner": "peroroti1973/biomewright：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%，本周 +71⭐",
+        "language": "unknown",
         "topics": [
-          "chinese",
-          "deep-learning",
-          "from-scratch",
-          "gpt",
-          "llm",
-          "lora",
-          "pytorch",
-          "transformer",
-          "tutorial"
+          "blender",
+          "dev",
+          "games",
+          "network"
         ]
       },
       {
         "rank": 47,
-        "repo": "VRonGitHub/RustCord",
-        "stars": 709,
-        "star_delta_1d": 15,
-        "star_delta_7d": 279,
-        "score": 42.8,
+        "repo": "MiniMax-AI/MiniMax-M4",
+        "stars": 1223,
+        "star_delta_1d": 9,
+        "star_delta_7d": 817,
+        "score": 42.7,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "VRonGitHub/RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Rust.，本周 +279⭐",
-        "language": "Rust",
+        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +817⭐",
+        "language": "unknown",
+        "topics": []
+      },
+      {
+        "rank": 48,
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "stars": 610,
+        "star_delta_1d": 69,
+        "star_delta_7d": 69,
+        "score": 42.7,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick faces o，本周 +69⭐",
+        "language": "unknown",
         "topics": [
-          "desktop-app",
-          "discord",
-          "discord-client",
-          "egui",
-          "electron-alternative",
-          "lightweight",
-          "linux",
-          "macos",
-          "native-app",
-          "rust",
+          "3d-modeling",
+          "3d-sculpting",
+          "ai",
+          "ai-materials",
+          "ai-texturing",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "free-api",
+          "game-assets",
+          "generative-ai",
+          "inpainting",
+          "no-api-key",
+          "pbr-materials",
+          "stable-diffusion",
+          "texture-generation",
+          "texture-projection",
           "windows"
         ]
       },
       {
         "rank": 49,
-        "repo": "DimitriFourny/vibeOS",
-        "stars": 887,
-        "star_delta_1d": 19,
-        "star_delta_7d": 507,
-        "score": 42.1,
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "stars": 1409,
+        "star_delta_1d": 14,
+        "star_delta_7d": 613,
+        "score": 42.5,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep，本周 +507⭐",
-        "language": "Rust",
+        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +613⭐",
+        "language": "HTML",
         "topics": []
       }
     ],
     "top_stars": [
       {
-        "rank": 26,
+        "rank": 27,
         "repo": "codecrafters-io/build-your-own-x",
-        "stars": 568066,
-        "star_delta_1d": 99,
-        "star_delta_7d": 1317,
-        "score": 55.7,
+        "stars": 568131,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1382,
+        "score": 51.2,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1317⭐",
+        "one_liner": "codecrafters-io/build-your-own-x：Master programming by recreating your favorite technologies from scratch.，本周 +1382⭐",
         "language": "Markdown",
         "topics": [
           "awesome-list",
@@ -3710,16 +3715,16 @@
         ]
       },
       {
-        "rank": 20,
+        "rank": 19,
         "repo": "sindresorhus/awesome",
-        "stars": 549338,
-        "star_delta_1d": 211,
-        "star_delta_7d": 3496,
-        "score": 57.0,
+        "stars": 549510,
+        "star_delta_1d": 172,
+        "star_delta_7d": 3668,
+        "score": 57.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3496⭐",
+        "one_liner": "sindresorhus/awesome：😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t，本周 +3668⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -3730,16 +3735,16 @@
         ]
       },
       {
-        "rank": 21,
+        "rank": 22,
         "repo": "public-apis/public-apis",
-        "stars": 503642,
-        "star_delta_1d": 90,
-        "star_delta_7d": 1239,
-        "score": 57.0,
+        "stars": 503713,
+        "star_delta_1d": 71,
+        "star_delta_7d": 1310,
+        "score": 54.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1239⭐",
+        "one_liner": "public-apis/public-apis：A collective list of free APIs，本周 +1310⭐",
         "language": "Python",
         "topics": [
           "api",
@@ -3758,16 +3763,16 @@
         ]
       },
       {
-        "rank": 16,
+        "rank": 14,
         "repo": "morluto/rea",
-        "stars": 493103,
-        "star_delta_1d": 516,
-        "star_delta_7d": 7317,
-        "score": 57.8,
+        "stars": 493478,
+        "star_delta_1d": 375,
+        "star_delta_7d": 7692,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7317⭐",
+        "one_liner": "morluto/rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior d，本周 +7692⭐",
         "language": "TypeScript",
         "topics": [
           "agent-skills",
@@ -3793,14 +3798,14 @@
         ]
       },
       {
-        "rank": 50,
+        "rank": 46,
         "repo": "EbookFoundation/free-programming-books",
-        "stars": 403458,
+        "stars": 403484,
         "star_delta_1d": 26,
-        "star_delta_7d": 582,
-        "score": 42.0,
+        "star_delta_7d": 608,
+        "score": 43.1,
         "labels": [],
-        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +582⭐",
+        "one_liner": "EbookFoundation/free-programming-books：:books: Freely available programming books，本周 +608⭐",
         "language": "Python",
         "topics": [
           "books",
@@ -3813,14 +3818,14 @@
       {
         "rank": 25,
         "repo": "awesome-selfhosted/awesome-selfhosted",
-        "stars": 344277,
-        "star_delta_1d": 111,
-        "star_delta_7d": 2038,
-        "score": 56.0,
+        "stars": 344353,
+        "star_delta_1d": 76,
+        "star_delta_7d": 2114,
+        "score": 52.8,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2038⭐",
+        "one_liner": "awesome-selfhosted/awesome-selfhosted：A list of Free Software network services and web applications which can be hoste，本周 +2114⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -3834,49 +3839,30 @@
         ]
       },
       {
-        "rank": 38,
+        "rank": 39,
         "repo": "mattpocock/skills",
-        "stars": 342483,
-        "star_delta_1d": 402,
-        "star_delta_7d": 5495,
-        "score": 46.7,
+        "stars": 342746,
+        "star_delta_1d": 263,
+        "star_delta_7d": 5758,
+        "score": 46.9,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5495⭐",
+        "one_liner": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.，本周 +5758⭐",
         "language": "Shell",
         "topics": []
       },
       {
-        "rank": 48,
-        "repo": "vinta/awesome-python",
-        "stars": 338754,
-        "star_delta_1d": 86,
-        "star_delta_7d": 400,
-        "score": 42.5,
-        "labels": [],
-        "one_liner": "vinta/awesome-python：The definitive list that answers \"I want to do X in Python, which tool should I ，本周 +400⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "awesome-list",
-          "python",
-          "python-frameworks",
-          "python-libraries",
-          "python-tools"
-        ]
-      },
-      {
-        "rank": 23,
+        "rank": 17,
         "repo": "obra/superpowers",
-        "stars": 334735,
-        "star_delta_1d": 252,
-        "star_delta_7d": 3235,
-        "score": 56.9,
+        "stars": 334914,
+        "star_delta_1d": 179,
+        "star_delta_7d": 3414,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3235⭐",
+        "one_liner": "obra/superpowers：An agentic skills framework & software development methodology that works.，本周 +3414⭐",
         "language": "Shell",
         "topics": [
           "ai",
@@ -3890,16 +3876,16 @@
         ]
       },
       {
-        "rank": 17,
+        "rank": 15,
         "repo": "affaan-m/ECC",
-        "stars": 318963,
-        "star_delta_1d": 390,
-        "star_delta_7d": 4645,
-        "score": 57.7,
+        "stars": 319314,
+        "star_delta_1d": 351,
+        "star_delta_7d": 4996,
+        "score": 58.0,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4645⭐",
+        "one_liner": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, se，本周 +4996⭐",
         "language": "JavaScript",
         "topics": [
           "ai-agents",
@@ -3913,17 +3899,17 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "repo": "deepseek-ai/deepseek-harness",
-        "stars": 292201,
-        "star_delta_1d": 237,
-        "star_delta_7d": 2558,
-        "score": 66.5,
+        "stars": 292302,
+        "star_delta_1d": 101,
+        "star_delta_7d": 2659,
+        "score": 66.7,
         "labels": [
           "🔥爆发中",
           "🏢大厂背书"
         ],
-        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2558⭐",
+        "one_liner": "deepseek-ai/deepseek-harness：DeepSeek Harness: Everything is a Plugin.，本周 +2659⭐",
         "language": "TypeScript",
         "topics": [
           "ai-agents",
@@ -3933,16 +3919,16 @@
         ]
       },
       {
-        "rank": 19,
+        "rank": 16,
         "repo": "NousResearch/hermes-agent",
-        "stars": 269151,
-        "star_delta_1d": 116,
-        "star_delta_7d": 1679,
-        "score": 57.2,
+        "stars": 269255,
+        "star_delta_1d": 104,
+        "star_delta_7d": 1783,
+        "score": 57.5,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1679⭐",
+        "one_liner": "NousResearch/hermes-agent：The agent that grows with you，本周 +1783⭐",
         "language": "Python",
         "topics": [
           "ai",
@@ -3961,16 +3947,16 @@
         ]
       },
       {
-        "rank": 15,
+        "rank": 26,
         "repo": "trimstray/the-book-of-secret-knowledge",
-        "stars": 264479,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1661,
-        "score": 57.9,
+        "stars": 264540,
+        "star_delta_1d": 61,
+        "star_delta_7d": 1722,
+        "score": 52.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1661⭐",
+        "one_liner": "trimstray/the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,，本周 +1722⭐",
         "language": "unknown",
         "topics": [
           "awesome",
@@ -3995,44 +3981,44 @@
         ]
       },
       {
-        "rank": 37,
+        "rank": 38,
         "repo": "multica-ai/andrej-karpathy-skills",
-        "stars": 239330,
-        "star_delta_1d": 106,
-        "star_delta_7d": 1571,
-        "score": 46.8,
+        "stars": 239437,
+        "star_delta_1d": 107,
+        "star_delta_7d": 1678,
+        "score": 47.1,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1571⭐",
+        "one_liner": "multica-ai/andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar，本周 +1678⭐",
         "language": "unknown",
         "topics": []
       },
       {
-        "rank": 11,
+        "rank": 21,
         "repo": "anomalyco/opencode",
-        "stars": 231761,
-        "star_delta_1d": 112,
-        "star_delta_7d": 1337,
-        "score": 60.0,
+        "stars": 231826,
+        "star_delta_1d": 65,
+        "star_delta_7d": 1402,
+        "score": 55.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1337⭐",
+        "one_liner": "anomalyco/opencode：The open source coding agent.，本周 +1402⭐",
         "language": "TypeScript",
         "topics": []
       },
       {
-        "rank": 13,
+        "rank": 10,
         "repo": "firecrawl/firecrawl",
-        "stars": 218198,
-        "star_delta_1d": 193,
-        "star_delta_7d": 3910,
-        "score": 59.2,
+        "stars": 218292,
+        "star_delta_1d": 94,
+        "star_delta_7d": 4004,
+        "score": 58.6,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +3910⭐",
+        "one_liner": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connec，本周 +4004⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -4057,16 +4043,16 @@
         ]
       },
       {
-        "rank": 12,
+        "rank": 18,
         "repo": "yt-dlp/yt-dlp",
-        "stars": 213846,
-        "star_delta_1d": 139,
-        "star_delta_7d": 1738,
-        "score": 59.3,
+        "stars": 213930,
+        "star_delta_1d": 84,
+        "star_delta_7d": 1822,
+        "score": 57.3,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1738⭐",
+        "one_liner": "yt-dlp/yt-dlp：A feature-rich command-line audio/video downloader，本周 +1822⭐",
         "language": "Python",
         "topics": [
           "cli",
@@ -4079,14 +4065,14 @@
         ]
       },
       {
-        "rank": 45,
+        "rank": 34,
         "repo": "n8n-io/n8n",
-        "stars": 213462,
-        "star_delta_1d": 41,
-        "star_delta_7d": 720,
-        "score": 44.8,
+        "stars": 213515,
+        "star_delta_1d": 53,
+        "star_delta_7d": 773,
+        "score": 47.6,
         "labels": [],
-        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +720⭐",
+        "one_liner": "n8n-io/n8n：Fair-code workflow automation platform with native AI capabilities. Combine visu，本周 +773⭐",
         "language": "TypeScript",
         "topics": [
           "ai",
@@ -4112,14 +4098,14 @@
         ]
       },
       {
-        "rank": 44,
+        "rank": 50,
         "repo": "ossu/computer-science",
-        "stars": 212383,
-        "star_delta_1d": 27,
-        "star_delta_7d": 651,
-        "score": 44.9,
+        "stars": 212391,
+        "star_delta_1d": 8,
+        "star_delta_7d": 659,
+        "score": 42.4,
         "labels": [],
-        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +651⭐",
+        "one_liner": "ossu/computer-science：🎓 Path to a free self-taught education in Computer Science!，本周 +659⭐",
         "language": "HTML",
         "topics": [
           "awesome-list",
@@ -4129,16 +4115,16 @@
         ]
       },
       {
-        "rank": 14,
+        "rank": 9,
         "repo": "DietrichGebert/ponytail",
-        "stars": 206943,
-        "star_delta_1d": 283,
-        "star_delta_7d": 4193,
-        "score": 59.0,
+        "stars": 207132,
+        "star_delta_1d": 189,
+        "star_delta_7d": 4382,
+        "score": 59.2,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4193⭐",
+        "one_liner": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code，本周 +4382⭐",
         "language": "JavaScript",
         "topics": [
           "agent-skills",
@@ -4154,33 +4140,32 @@
         ]
       },
       {
-        "rank": 32,
+        "rank": 28,
         "repo": "anthropics/skills",
-        "stars": 205721,
-        "star_delta_1d": 170,
-        "star_delta_7d": 2594,
-        "score": 50.7,
+        "stars": 205826,
+        "star_delta_1d": 105,
+        "star_delta_7d": 2699,
+        "score": 50.9,
         "labels": [
           "🔥爆发中"
         ],
-        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2594⭐",
+        "one_liner": "anthropics/skills：Public repository for Agent Skills，本周 +2699⭐",
         "language": "Python",
         "topics": [
           "agent-skills"
         ]
       },
       {
-        "rank": 7,
+        "rank": 12,
         "repo": "microsoft/markitdown",
-        "stars": 200348,
-        "star_delta_1d": 77,
-        "star_delta_7d": 1072,
-        "score": 62.1,
+        "stars": 200396,
+        "star_delta_1d": 48,
+        "star_delta_7d": 1120,
+        "score": 58.2,
         "labels": [
-          "🔥爆发中",
           "🏢大厂背书"
         ],
-        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1072⭐",
+        "one_liner": "microsoft/markitdown：Python tool for converting files and office documents to Markdown.，本周 +1120⭐",
         "language": "Python",
         "topics": [
           "autogen",
@@ -4193,16 +4178,14 @@
         ]
       },
       {
-        "rank": 22,
+        "rank": 31,
         "repo": "avelino/awesome-go",
-        "stars": 198386,
-        "star_delta_1d": 167,
-        "star_delta_7d": 1353,
-        "score": 57.0,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1353⭐",
+        "stars": 198431,
+        "star_delta_1d": 45,
+        "star_delta_7d": 1398,
+        "score": 49.3,
+        "labels": [],
+        "one_liner": "avelino/awesome-go：A curated list of awesome Go frameworks, libraries and software，本周 +1398⭐",
         "language": "Go",
         "topics": [
           "awesome",
@@ -4214,33 +4197,14 @@
         ]
       },
       {
-        "rank": 39,
-        "repo": "521xueweihan/HelloGitHub",
-        "stars": 193802,
-        "star_delta_1d": 142,
-        "star_delta_7d": 1437,
-        "score": 46.3,
-        "labels": [
-          "🔥爆发中"
-        ],
-        "one_liner": "521xueweihan/HelloGitHub：:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source proj，本周 +1437⭐",
-        "language": "Python",
-        "topics": [
-          "awesome",
-          "github",
-          "hellogithub",
-          "python"
-        ]
-      },
-      {
-        "rank": 33,
+        "rank": 32,
         "repo": "ollama/ollama",
-        "stars": 189577,
-        "star_delta_1d": 51,
-        "star_delta_7d": 841,
-        "score": 50.2,
+        "stars": 189612,
+        "star_delta_1d": 35,
+        "star_delta_7d": 876,
+        "score": 48.6,
         "labels": [],
-        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +841⭐",
+        "one_liner": "ollama/ollama：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge，本周 +876⭐",
         "language": "Go",
         "topics": [
           "deepseek",
@@ -4260,17 +4224,17 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 2,
         "repo": "wrong-nebula/sculta",
-        "stars": 13380,
-        "star_delta_1d": 588,
-        "star_delta_7d": 588,
-        "score": 65.2,
+        "stars": 13685,
+        "star_delta_1d": 305,
+        "star_delta_7d": 893,
+        "score": 71.9,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo，本周 +588⭐",
+        "one_liner": "wrong-nebula/sculta：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative ，本周 +893⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -4286,45 +4250,45 @@
       {
         "rank": 1,
         "repo": "larpcity/larp",
-        "stars": 10553,
-        "star_delta_1d": 1128,
-        "star_delta_7d": 3656,
-        "score": 74.8,
+        "stars": 11463,
+        "star_delta_1d": 910,
+        "star_delta_7d": 4566,
+        "score": 74.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +3656⭐",
+        "one_liner": "larpcity/larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l，本周 +4566⭐",
         "language": "HLSL",
         "topics": []
       },
       {
-        "rank": 9,
+        "rank": 7,
         "repo": "mxhm11cr/WSM",
-        "stars": 5456,
-        "star_delta_1d": 344,
-        "star_delta_7d": 4783,
-        "score": 61.2,
+        "stars": 5649,
+        "star_delta_1d": 193,
+        "star_delta_7d": 4976,
+        "score": 61.1,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4783⭐",
+        "one_liner": "mxhm11cr/WSM：Run macOS applications on your Windows desktop, with a background runtime and in，本周 +4976⭐",
         "language": "C++",
         "topics": []
       },
       {
-        "rank": 5,
+        "rank": 4,
         "repo": "HKUDS/Game-Anything",
-        "stars": 3184,
-        "star_delta_1d": 719,
-        "star_delta_7d": 2706,
-        "score": 64.1,
+        "stars": 3454,
+        "star_delta_1d": 270,
+        "star_delta_7d": 2976,
+        "score": 64.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2706⭐",
+        "one_liner": "HKUDS/Game-Anything：Game-Anything: Play Games. Learn Anything，本周 +2976⭐",
         "language": "JavaScript",
         "topics": [
           "agentic-ai",
@@ -4340,105 +4304,104 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 6,
         "repo": "openai/mcpfs",
-        "stars": 3093,
-        "star_delta_1d": 94,
-        "star_delta_7d": 2646,
-        "score": 65.3,
+        "stars": 3163,
+        "star_delta_1d": 70,
+        "star_delta_7d": 2716,
+        "score": 61.9,
         "labels": [
           "🔥爆发中",
           "🌱新星",
           "🏢大厂背书"
         ],
-        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2646⭐",
+        "one_liner": "openai/mcpfs：MCP Filesystem Tools，本周 +2716⭐",
         "language": "Rust",
         "topics": []
       },
       {
-        "rank": 6,
+        "rank": 5,
         "repo": "MiniMax-AI/MFlashKV",
-        "stars": 2113,
-        "star_delta_1d": 515,
-        "star_delta_7d": 1533,
-        "score": 63.3,
+        "stars": 2289,
+        "star_delta_1d": 176,
+        "star_delta_7d": 1709,
+        "score": 62.4,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1533⭐",
+        "one_liner": "MiniMax-AI/MFlashKV：，本周 +1709⭐",
         "language": "C++",
         "topics": []
       },
       {
-        "rank": 36,
-        "repo": "luka0x12/Lyra",
-        "stars": 1851,
-        "star_delta_1d": 31,
-        "star_delta_7d": 1230,
-        "score": 49.4,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1230⭐",
-        "language": "Python",
-        "topics": []
-      },
-      {
-        "rank": 10,
+        "rank": 8,
         "repo": "xikhar/pixelcore",
-        "stars": 1736,
-        "star_delta_1d": 243,
-        "star_delta_7d": 1344,
-        "score": 60.6,
+        "stars": 1884,
+        "star_delta_1d": 148,
+        "star_delta_7d": 1492,
+        "score": 60.3,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1344⭐",
+        "one_liner": "xikhar/pixelcore：An Agent Skill for making pixel art games and animations，本周 +1492⭐",
         "language": "JavaScript",
         "topics": []
       },
       {
-        "rank": 40,
-        "repo": "paipiange/uncensored-nsfw-ai-zh",
-        "stars": 1395,
-        "star_delta_1d": 40,
-        "star_delta_7d": 599,
-        "score": 46.0,
+        "rank": 35,
+        "repo": "luka0x12/Lyra",
+        "stars": 1868,
+        "star_delta_1d": 17,
+        "star_delta_7d": 1247,
+        "score": 47.4,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +599⭐",
+        "one_liner": "luka0x12/Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us，本周 +1247⭐",
+        "language": "Python",
+        "topics": []
+      },
+      {
+        "rank": 49,
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "stars": 1409,
+        "star_delta_1d": 14,
+        "star_delta_7d": 613,
+        "score": 42.5,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "paipiange/uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），本周 +613⭐",
         "language": "HTML",
         "topics": []
       },
       {
-        "rank": 24,
+        "rank": 29,
         "repo": "google-deepmind/formal-papers",
-        "stars": 1355,
-        "star_delta_1d": 71,
-        "star_delta_7d": 939,
-        "score": 56.5,
+        "stars": 1383,
+        "star_delta_1d": 28,
+        "star_delta_7d": 967,
+        "score": 50.7,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +939⭐",
+        "one_liner": "google-deepmind/formal-papers：Open collection of machine-checked mathematical and computer science formalizati，本周 +967⭐",
         "language": "Lean",
         "topics": []
       },
       {
-        "rank": 27,
+        "rank": 23,
         "repo": "seeARMS/keystone",
-        "stars": 1350,
-        "star_delta_1d": 22,
-        "star_delta_7d": 848,
-        "score": 55.0,
+        "stars": 1364,
+        "star_delta_1d": 14,
+        "star_delta_7d": 862,
+        "score": 54.5,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +848⭐",
+        "one_liner": "seeARMS/keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English ，本周 +862⭐",
         "language": "Python",
         "topics": [
           "ai-key",
@@ -4464,31 +4427,17 @@
         ]
       },
       {
-        "rank": 43,
-        "repo": "MiniMax-AI/MiniMax-M4",
-        "stars": 1214,
-        "star_delta_1d": 28,
-        "star_delta_7d": 808,
-        "score": 45.3,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +808⭐",
-        "language": "unknown",
-        "topics": []
-      },
-      {
-        "rank": 18,
+        "rank": 20,
         "repo": "atomsprout/vphone-windows",
-        "stars": 1164,
-        "star_delta_1d": 207,
-        "star_delta_7d": 694,
-        "score": 57.5,
+        "stars": 1251,
+        "star_delta_1d": 87,
+        "star_delta_7d": 781,
+        "score": 55.8,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +694⭐",
+        "one_liner": "atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on ，本周 +781⭐",
         "language": "PowerShell",
         "topics": [
           "arm64",
@@ -4506,46 +4455,73 @@
         ]
       },
       {
-        "rank": 35,
+        "rank": 47,
+        "repo": "MiniMax-AI/MiniMax-M4",
+        "stars": 1223,
+        "star_delta_1d": 9,
+        "star_delta_7d": 817,
+        "score": 42.7,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "MiniMax-AI/MiniMax-M4：，本周 +817⭐",
+        "language": "unknown",
+        "topics": []
+      },
+      {
+        "rank": 40,
         "repo": "RX-003/g1-multiline-research",
-        "stars": 1148,
-        "star_delta_1d": 59,
-        "star_delta_7d": 747,
-        "score": 49.6,
+        "stars": 1179,
+        "star_delta_1d": 31,
+        "star_delta_7d": 778,
+        "score": 46.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +747⭐",
+        "one_liner": "RX-003/g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单，本周 +778⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 28,
+        "rank": 33,
         "repo": "datawhalechina/how-agentic",
-        "stars": 1101,
-        "star_delta_1d": 279,
-        "star_delta_7d": 515,
-        "score": 54.9,
+        "stars": 1161,
+        "star_delta_1d": 60,
+        "star_delta_7d": 575,
+        "score": 48.1,
         "labels": [
-          "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +515⭐",
+        "one_liner": "datawhalechina/how-agentic：📚 《从零开始设计智能体》，本周 +575⭐",
         "language": "Python",
         "topics": []
       },
       {
-        "rank": 29,
-        "repo": "EL4CTEO/rust-blender-mcp",
-        "stars": 890,
-        "star_delta_1d": 127,
-        "star_delta_7d": 560,
-        "score": 54.8,
+        "rank": 13,
+        "repo": "sai2fast/zword",
+        "stars": 1090,
+        "star_delta_1d": 286,
+        "star_delta_7d": 701,
+        "score": 58.0,
         "labels": [
           "🔥爆发中",
           "🌱新星"
         ],
-        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +560⭐",
+        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +701⭐",
+        "language": "Rust",
+        "topics": []
+      },
+      {
+        "rank": 24,
+        "repo": "EL4CTEO/rust-blender-mcp",
+        "stars": 972,
+        "star_delta_1d": 82,
+        "star_delta_7d": 642,
+        "score": 53.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "EL4CTEO/rust-blender-mcp：Blender MCP, in Rust. 20x faster tool calls.，本周 +642⭐",
         "language": "Rust",
         "topics": [
           "3d",
@@ -4566,30 +4542,16 @@
         ]
       },
       {
-        "rank": 49,
-        "repo": "DimitriFourny/vibeOS",
-        "stars": 887,
-        "star_delta_1d": 19,
-        "star_delta_7d": 507,
-        "score": 42.1,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep，本周 +507⭐",
-        "language": "Rust",
-        "topics": []
-      },
-      {
-        "rank": 31,
+        "rank": 42,
         "repo": "nvdriver/nvdriver-windows",
-        "stars": 834,
-        "star_delta_1d": 94,
-        "star_delta_7d": 488,
-        "score": 51.8,
+        "stars": 873,
+        "star_delta_1d": 39,
+        "star_delta_7d": 527,
+        "score": 44.3,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +488⭐",
+        "one_liner": "nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour，本周 +527⭐",
         "language": "Rust",
         "topics": [
           "driver",
@@ -4603,84 +4565,44 @@
         ]
       },
       {
-        "rank": 30,
-        "repo": "sai2fast/zword",
-        "stars": 804,
-        "star_delta_1d": 415,
-        "star_delta_7d": 415,
-        "score": 52.3,
+        "rank": 37,
+        "repo": "shengshu-ai/Vidu-S3",
+        "stars": 791,
+        "star_delta_1d": 202,
+        "star_delta_7d": 202,
+        "score": 47.2,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in ，本周 +415⭐",
-        "language": "Rust",
+        "one_liner": "shengshu-ai/Vidu-S3：The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code，本周 +202⭐",
+        "language": "Python",
         "topics": []
       },
       {
-        "rank": 8,
+        "rank": 11,
         "repo": "BilibiliSponsorBlock/plugin",
-        "stars": 720,
-        "star_delta_1d": 77,
-        "star_delta_7d": 321,
-        "score": 61.6,
+        "stars": 770,
+        "star_delta_1d": 50,
+        "star_delta_7d": 371,
+        "score": 58.2,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +321⭐",
+        "one_liner": "BilibiliSponsorBlock/plugin：小电视空降助手（Re 复活版？），本周 +371⭐",
         "language": "TypeScript",
         "topics": []
       },
       {
-        "rank": 47,
-        "repo": "VRonGitHub/RustCord",
-        "stars": 709,
-        "star_delta_1d": 15,
-        "star_delta_7d": 279,
-        "score": 42.8,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "VRonGitHub/RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Rust.，本周 +279⭐",
-        "language": "Rust",
-        "topics": [
-          "desktop-app",
-          "discord",
-          "discord-client",
-          "egui",
-          "electron-alternative",
-          "lightweight",
-          "linux",
-          "macos",
-          "native-app",
-          "rust",
-          "windows"
-        ]
-      },
-      {
-        "rank": 42,
-        "repo": "huladabang/luci-theme-maofan",
-        "stars": 704,
-        "star_delta_1d": 54,
-        "star_delta_7d": 302,
-        "score": 45.5,
-        "labels": [
-          "🌱新星"
-        ],
-        "one_liner": "huladabang/luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘，本周 +302⭐",
-        "language": "JavaScript",
-        "topics": []
-      },
-      {
-        "rank": 34,
+        "rank": 41,
         "repo": "liebridunin1973/meshmuse",
-        "stars": 688,
-        "star_delta_1d": 255,
-        "star_delta_7d": 255,
-        "score": 49.7,
+        "stars": 746,
+        "star_delta_1d": 58,
+        "star_delta_7d": 313,
+        "score": 45.2,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +255⭐",
+        "one_liner": "liebridunin1973/meshmuse：AI assistant and MCP bridge for Blender: chat with a local or cloud model that b，本周 +313⭐",
         "language": "unknown",
         "topics": [
           "3d-modeling",
@@ -4705,40 +4627,30 @@
         ]
       },
       {
-        "rank": 46,
-        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-        "stars": 613,
-        "star_delta_1d": 51,
-        "star_delta_7d": 244,
-        "score": 43.1,
+        "rank": 30,
+        "repo": "QwinkleTee/fastsh",
+        "stars": 727,
+        "star_delta_1d": 243,
+        "star_delta_7d": 243,
+        "score": 50.1,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "l0K1ngg/how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释，本周 +244⭐",
-        "language": "Jupyter Notebook",
-        "topics": [
-          "chinese",
-          "deep-learning",
-          "from-scratch",
-          "gpt",
-          "llm",
-          "lora",
-          "pytorch",
-          "transformer",
-          "tutorial"
-        ]
+        "one_liner": "QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in，本周 +243⭐",
+        "language": "Rust",
+        "topics": []
       },
       {
-        "rank": 41,
+        "rank": 43,
         "repo": "aporiafox/AI-Xue",
-        "stars": 611,
-        "star_delta_1d": 193,
-        "star_delta_7d": 193,
-        "score": 45.7,
+        "stars": 686,
+        "star_delta_1d": 75,
+        "star_delta_7d": 268,
+        "score": 44.0,
         "labels": [
           "🌱新星"
         ],
-        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +193⭐",
+        "one_liner": "aporiafox/AI-Xue：《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0），本周 +268⭐",
         "language": "Typst",
         "topics": [
           "ai",
@@ -4749,50 +4661,136 @@
           "textbook",
           "typst"
         ]
+      },
+      {
+        "rank": 45,
+        "repo": "peroroti1973/biomewright",
+        "stars": 610,
+        "star_delta_1d": 71,
+        "star_delta_7d": 71,
+        "score": 43.1,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "peroroti1973/biomewright：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%，本周 +71⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "dev",
+          "games",
+          "network"
+        ]
+      },
+      {
+        "rank": 48,
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "stars": 610,
+        "star_delta_1d": 69,
+        "star_delta_7d": 69,
+        "score": 42.7,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick faces o，本周 +69⭐",
+        "language": "unknown",
+        "topics": [
+          "3d-modeling",
+          "3d-sculpting",
+          "ai",
+          "ai-materials",
+          "ai-texturing",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "free-api",
+          "game-assets",
+          "generative-ai",
+          "inpainting",
+          "no-api-key",
+          "pbr-materials",
+          "stable-diffusion",
+          "texture-generation",
+          "texture-projection",
+          "windows"
+        ]
+      },
+      {
+        "rank": 44,
+        "repo": "righrasliastif1987/quadsmith",
+        "stars": 607,
+        "star_delta_1d": 73,
+        "star_delta_7d": 73,
+        "score": 43.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "righrasliastif1987/quadsmith：<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"<，本周 +73⭐",
+        "language": "unknown",
+        "topics": [
+          "blender",
+          "games"
+        ]
+      },
+      {
+        "rank": 36,
+        "repo": "bruceblay/materia-ui",
+        "stars": 528,
+        "star_delta_1d": 106,
+        "star_delta_7d": 106,
+        "score": 47.4,
+        "labels": [
+          "🌱新星"
+        ],
+        "one_liner": "bruceblay/materia-ui：，本周 +106⭐",
+        "language": "TypeScript",
+        "topics": []
       }
     ],
     "total_candidates": 50,
     "language_distribution": {
-      "Python": 12,
-      "Rust": 7,
-      "TypeScript": 6,
-      "unknown": 6,
-      "JavaScript": 5,
+      "Python": 11,
+      "unknown": 9,
+      "TypeScript": 7,
+      "Rust": 6,
+      "JavaScript": 4,
       "C++": 2,
-      "Go": 2,
       "Shell": 2,
+      "Go": 2,
       "HTML": 2,
       "HLSL": 1,
       "PowerShell": 1,
-      "Lean": 1,
       "Markdown": 1,
-      "Typst": 1,
-      "Jupyter Notebook": 1
+      "Lean": 1,
+      "Typst": 1
     },
     "topic_distribution": {
-      "llm": 10,
+      "llm": 9,
       "ai-agents": 8,
-      "awesome-list": 7,
+      "ai": 7,
       "mcp": 6,
-      "ai": 6,
-      "awesome": 6,
-      "rust": 5,
+      "awesome-list": 6,
       "claude-code": 5,
-      "python": 4,
+      "blender": 5,
+      "rust": 4,
       "claude": 4,
+      "awesome": 4,
       "windows": 4,
-      "cli": 3,
       "agent-skills": 3,
-      "linux": 3,
+      "cli": 3,
       "lists": 3,
       "resources": 3,
       "self-hosted": 3,
+      "3d-modeling": 3,
+      "blender-addon": 3,
       "mcp-server": 3,
-      "dsh-plugin": 2,
       "3d": 2,
+      "dsh-plugin": 2,
+      "developer-tools": 2,
       "markdown": 2,
       "openai": 2,
-      "developer-tools": 2,
+      "linux": 2,
+      "python": 2,
       "security": 2,
       "typescript": 2,
       "anthropic": 2,
@@ -4801,23 +4799,22 @@
       "free": 2,
       "list": 2,
       "open-source": 2,
+      "ollama": 2,
+      "model-context-protocol": 2,
       "go": 2,
       "golang": 2,
       "hacktoberfest": 2,
-      "ollama": 2,
-      "3d-modeling": 2,
-      "blender": 2,
-      "blender-addon": 2,
-      "model-context-protocol": 2,
       "automation": 2,
-      "chinese": 2,
+      "blender-extension": 2,
+      "creative-tools": 2,
       "education": 2,
-      "cordis": 1,
-      "dsh": 1,
+      "games": 2,
       "3mf": 1,
       "cad": 1,
       "gltf": 1,
       "step": 1,
+      "cordis": 1,
+      "dsh": 1,
       "agentic-ai": 1,
       "browser-games": 1,
       "edtech": 1,
@@ -4826,16 +4823,10 @@
       "game-generation": 1,
       "reinforcement-learning": 1,
       "rl-environment": 1,
-      "autogen": 1,
-      "autogen-extension": 1,
-      "langchain": 1,
-      "microsoft-office": 1,
-      "pdf": 1,
-      "downloader": 1,
-      "sponsorblock": 1,
-      "youtube-dl": 1,
-      "youtube-downloader": 1,
-      "yt-dlp": 1,
+      "claude-code-plugin": 1,
+      "cursor-rules": 1,
+      "prompt-engineering": 1,
+      "yagni": 1,
       "ai-crawler": 1,
       "ai-scraping": 1,
       "ai-search": 1,
@@ -4851,23 +4842,11 @@
       "web-scraping": 1,
       "web-search": 1,
       "webscraping": 1,
-      "claude-code-plugin": 1,
-      "cursor-rules": 1,
-      "prompt-engineering": 1,
-      "yagni": 1,
-      "bsd": 1,
-      "cheatsheets": 1,
-      "devops": 1,
-      "guidelines": 1,
-      "hacking": 1,
-      "hacks": 1,
-      "howtos": 1,
-      "manuals": 1,
-      "one-liners": 1,
-      "pentesters": 1,
-      "search-engines": 1,
-      "security-researchers": 1,
-      "sysops": 1,
+      "autogen": 1,
+      "autogen-extension": 1,
+      "langchain": 1,
+      "microsoft-office": 1,
+      "pdf": 1,
       "android": 1,
       "cpp": 1,
       "html": 1,
@@ -4878,6 +4857,25 @@
       "react": 1,
       "touhou": 1,
       "productivity": 1,
+      "ai-agent": 1,
+      "chatgpt": 1,
+      "codex": 1,
+      "hermes": 1,
+      "hermes-agent": 1,
+      "nous-research": 1,
+      "brainstorming": 1,
+      "coding": 1,
+      "obra": 1,
+      "sdlc": 1,
+      "skills": 1,
+      "subagent-driven-development": 1,
+      "superpowers": 1,
+      "downloader": 1,
+      "sponsorblock": 1,
+      "youtube-dl": 1,
+      "youtube-downloader": 1,
+      "yt-dlp": 1,
+      "unicorns": 1,
       "arm64": 1,
       "emulator": 1,
       "ios": 1,
@@ -4889,36 +4887,12 @@
       "virtualization": 1,
       "vphone": 1,
       "vulkan": 1,
-      "ai-agent": 1,
-      "chatgpt": 1,
-      "codex": 1,
-      "hermes": 1,
-      "hermes-agent": 1,
-      "nous-research": 1,
-      "unicorns": 1,
       "api": 1,
       "dataset": 1,
       "public": 1,
       "public-api": 1,
       "public-apis": 1,
       "software": 1,
-      "golang-library": 1,
-      "brainstorming": 1,
-      "coding": 1,
-      "obra": 1,
-      "sdlc": 1,
-      "skills": 1,
-      "subagent-driven-development": 1,
-      "superpowers": 1,
-      "cloud": 1,
-      "free-software": 1,
-      "hosting": 1,
-      "privacy": 1,
-      "selfhosted": 1,
-      "programming": 1,
-      "tutorial-code": 1,
-      "tutorial-exercises": 1,
-      "tutorials": 1,
       "ai-key": 1,
       "ai-port": 1,
       "computer-vision": 1,
@@ -4940,11 +4914,29 @@
       "gamedev": 1,
       "pyo3": 1,
       "rendering": 1,
-      "driver": 1,
-      "gpu": 1,
-      "no-std": 1,
-      "nvdriver": 1,
-      "wddm": 1,
+      "cloud": 1,
+      "free-software": 1,
+      "hosting": 1,
+      "privacy": 1,
+      "selfhosted": 1,
+      "bsd": 1,
+      "cheatsheets": 1,
+      "devops": 1,
+      "guidelines": 1,
+      "hacking": 1,
+      "hacks": 1,
+      "howtos": 1,
+      "manuals": 1,
+      "one-liners": 1,
+      "pentesters": 1,
+      "search-engines": 1,
+      "security-researchers": 1,
+      "sysops": 1,
+      "programming": 1,
+      "tutorial-code": 1,
+      "tutorial-exercises": 1,
+      "tutorials": 1,
+      "golang-library": 1,
       "deepseek": 1,
       "gemma": 1,
       "glm": 1,
@@ -4955,24 +4947,6 @@
       "mistral": 1,
       "muse": 1,
       "qwen": 1,
-      "ai-3d": 1,
-      "ai-assistant": 1,
-      "blender-extension": 1,
-      "creative-tools": 1,
-      "lighting": 1,
-      "local-llm": 1,
-      "materials": 1,
-      "procedural-modeling": 1,
-      "scene-generation": 1,
-      "text-to-3d": 1,
-      "github": 1,
-      "hellogithub": 1,
-      "high-school": 1,
-      "textbook": 1,
-      "typst": 1,
-      "computer-science": 1,
-      "courses": 1,
-      "curriculum": 1,
       "data-flow": 1,
       "integration-framework": 1,
       "integrations": 1,
@@ -4984,30 +4958,46 @@
       "no-code": 1,
       "workflow": 1,
       "workflow-automation": 1,
-      "deep-learning": 1,
-      "from-scratch": 1,
-      "gpt": 1,
-      "lora": 1,
-      "pytorch": 1,
-      "transformer": 1,
-      "tutorial": 1,
-      "desktop-app": 1,
-      "discord": 1,
-      "discord-client": 1,
-      "egui": 1,
-      "electron-alternative": 1,
-      "lightweight": 1,
-      "macos": 1,
-      "native-app": 1,
-      "python-frameworks": 1,
-      "python-libraries": 1,
-      "python-tools": 1,
+      "ai-3d": 1,
+      "ai-assistant": 1,
+      "lighting": 1,
+      "local-llm": 1,
+      "materials": 1,
+      "procedural-modeling": 1,
+      "scene-generation": 1,
+      "text-to-3d": 1,
+      "driver": 1,
+      "gpu": 1,
+      "no-std": 1,
+      "nvdriver": 1,
+      "wddm": 1,
+      "chinese": 1,
+      "high-school": 1,
+      "textbook": 1,
+      "typst": 1,
+      "dev": 1,
+      "network": 1,
       "books": 1,
-      "resource": 1
+      "resource": 1,
+      "3d-sculpting": 1,
+      "ai-materials": 1,
+      "ai-texturing": 1,
+      "free-api": 1,
+      "game-assets": 1,
+      "generative-ai": 1,
+      "inpainting": 1,
+      "no-api-key": 1,
+      "pbr-materials": 1,
+      "stable-diffusion": 1,
+      "texture-generation": 1,
+      "texture-projection": 1,
+      "computer-science": 1,
+      "courses": 1,
+      "curriculum": 1
     },
     "label_statistics": {
-      "🔥爆发中": 31,
-      "🌱新星": 25,
+      "🌱新星": 27,
+      "🔥爆发中": 26,
       "🏢大厂背书": 3
     }
   }
